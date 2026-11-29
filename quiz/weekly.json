@@ -1,112 +1,112 @@
 [
  {
-  "q": "Which country recently emerged as the third-largest arms exporter to Europe according to the Defence Secretary?",
+  "q": "Who is the Indian chess grandmaster competing in the World Chess Championship against in-form Sindarov?",
   "options": [
-   "Israel",
-   "India",
-   "South Korea",
-   "Japan"
+   "Praggnanandhaa R",
+   "D. Gukesh",
+   "Viswanathan Anand",
+   "Arjun Erigaisi"
+  ],
+  "answer": 1,
+  "why": "D. Gukesh is playing in the World Chess Championship."
+ },
+ {
+  "q": "Which country did India recently operationalise its resident mission in?",
+  "options": [
+   "Costa Rica",
+   "Panama",
+   "Fiji",
+   "Chile"
+  ],
+  "answer": 0,
+  "why": "India operationalised its resident mission in Costa Rica."
+ },
+ {
+  "q": "What is the traditional stick-fighting martial art from Telangana that was featured at Khelo India?",
+  "options": [
+   "Kalarippayattu",
+   "Silambam",
+   "Karra samu",
+   "Thang-ta"
+  ],
+  "answer": 2,
+  "why": "Telangana's traditional martial art 'Karra samu' took center stage at Khelo India."
+ },
+ {
+  "q": "Which country's navy participated alongside the Indian Army in the joint military exercise held in Rupandehi / Saljhandi?",
+  "options": [
+   "Bhutan",
+   "Nepal",
+   "Bangladesh",
+   "Sri Lanka"
+  ],
+  "answer": 1,
+  "why": "The India-Nepal joint military exercise (Surya Kiran) took place between the Indian and Nepali armies."
+ },
+ {
+  "q": "Which final Project 17A frigate was recently received by the Indian Navy from GRSE?",
+  "options": [
+   "Nilgiri",
+   "Udaygiri",
+   "Vindhyagiri",
+   "Taragiri"
+  ],
+  "answer": 2,
+  "why": "The Indian Navy received the final Project 17A frigate named Vindhyagiri."
+ },
+ {
+  "q": "Who assumed charge as the 31st Army chief and unveiled the 'VIJAY' vision?",
+  "options": [
+   "General Manoj Pande",
+   "General Upendra Dwivedi",
+   "General Dhiraj Seth",
+   "General Anil Chauhan"
+  ],
+  "answer": 2,
+  "why": "General Dhiraj Seth assumed charge as the 31st Army chief."
+ },
+ {
+  "q": "According to the Defence Secretary, India has emerged as the ________ largest arms exporter to Europe.",
+  "options": [
+   "Second",
+   "Third",
+   "Fourth",
+   "Fifth"
   ],
   "answer": 1,
   "why": "India has emerged as the third-largest arms exporter to Europe."
  },
  {
-  "q": "What is the name of the indigenously built diving support craft recently received by the Indian Navy in Mumbai?",
+  "q": "Which city's metro network facilitated the quick transportation of a donor heart from Goraguntepalya to Bommasandra?",
   "options": [
-   "DSC A21",
-   "INS Vikrant",
-   "INS Vagir",
-   "DSC Sagar"
-  ],
-  "answer": 0,
-  "why": "The Indian Navy received the indigenously built diving support craft DSC A21."
- },
- {
-  "q": "Which game achieved a record $3.79 billion in first-day retail sales according to Rockstar Games?",
-  "options": [
-   "Call of Duty: Modern Warfare III",
-   "Cyberpunk 2077",
-   "Grand Theft Auto VI",
-   "Red Dead Redemption 3"
+   "Chennai Metro",
+   "Kolkata Metro",
+   "Bengaluru Metro",
+   "Delhi Metro"
   ],
   "answer": 2,
-  "why": "Grand Theft Auto VI set a record with $3.79 billion in first-day retail sales."
+  "why": "Bengaluru Metro facilitated the transportation of the donor heart."
  },
  {
-  "q": "Who won the Las Vegas Grand Prix for the third time in four years?",
+  "q": "Which country voted to end its 'nuclear-free homeland' policy and reopen the door to nuclear power use?",
   "options": [
-   "Lewis Hamilton",
-   "Charles Leclerc",
-   "Max Verstappen",
-   "Lando Norris"
-  ],
-  "answer": 2,
-  "why": "Max Verstappen won the Las Vegas Grand Prix for the third time in four years."
- },
- {
-  "q": "Which state recently gained national recognition for its progress in HIV/AIDS control?",
-  "options": [
-   "Kerala",
-   "Tamil Nadu",
-   "Andhra Pradesh",
-   "Maharashtra"
-  ],
-  "answer": 2,
-  "why": "Andhra Pradesh received national recognition for its HIV/AIDS control progress."
- },
- {
-  "q": "Who is confirmed by Cricket Australia to remain as the Test cricket captain with 'unanimous support'?",
-  "options": [
-   "Steve Smith",
-   "Travis Head",
-   "Pat Cummins",
-   "Alex Carey"
-  ],
-  "answer": 2,
-  "why": "Pat Cummins won Cricket Australia's unanimous support to remain Test captain."
- },
- {
-  "q": "Which sector in India recorded a series-high growth of 10.9% in October 2026?",
-  "options": [
-   "Core sector",
-   "IT sector",
-   "Agricultural sector",
-   "Automobile sector"
-  ],
-  "answer": 0,
-  "why": "India's core sector growth reached a series-high of 10.9% in October 2026."
- },
- {
-  "q": "Who wrote a letter to the Chief Justice of India (CJI) to urgently appoint a successor for the Jharkhand HC Chief Justice?",
-  "options": [
-   "Governor of Jharkhand",
-   "Hemant Soren",
-   "Champai Soren",
-   "Speaker of Jharkhand Assembly"
+   "Japan",
+   "Taiwan",
+   "South Korea",
+   "Germany"
   ],
   "answer": 1,
-  "why": "Jharkhand CM Hemant Soren wrote to the CJI regarding the High Court Chief Justice succession."
+  "why": "Taiwan voted to end its 'nuclear-free homeland' policy."
  },
  {
-  "q": "Which Indian Army officer from Karkala was recently promoted to the rank of Major General?",
+  "q": "Which financial institutions retained their Domestic Systemically Important Banks (D-SIB) status as per the RBI?",
   "options": [
-   "Sachidananda Prabhu",
-   "M.M. Naravane",
-   "Upendra Dwivedi",
-   "Anil Chauhan"
+   "SBI, HDFC Bank, and ICICI Bank",
+   "PNB, Axis Bank, and SBI",
+   "ICICI Bank, Kotak Mahindra, and HDFC Bank",
+   "SBI, PNB, and Bank of Baroda"
   ],
   "answer": 0,
-  "why": "Sachidananda Prabhu from Karkala was promoted to Major General in the Indian Army."
- },
- {
-  "q": "Which country's climate minister arrived in Delhi to attend the SCO Civilisations Dialogue Forum?",
-  "options": [
-   "Bangladesh",
-   "Pakistan",
-   "China",
-   "Afghanistan"
-  ],
-  "answer": 1,
-  "why": "Pakistan's Climate Minister visited Delhi for the SCO Civilisations Dialogue Forum."
+  "why": "SBI, HDFC Bank, and ICICI Bank retained their D-SIB status."
  }
 ]

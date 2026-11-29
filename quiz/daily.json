@@ -1,57 +1,57 @@
 [
  {
-  "q": "Who recently assumed charge as the 31st Army Chief of India?",
+  "q": "Who has been appointed to lead the India U19 team in the Women's Asia Cup?",
   "options": [
-   "General Dhiraj Seth",
-   "General Manoj Pande",
-   "General Upendra Dwivedi",
-   "General Anil Chauhan"
+   "Smriti Mandhana",
+   "Bhavika Ahire",
+   "Shafali Verma",
+   "Richa Ghosh"
   ],
-  "answer": 0,
-  "why": "General Dhiraj Seth assumed charge as the 31st Army chief."
+  "answer": 1,
+  "why": "Bhavika Ahire was appointed as the captain of the India U19 team for the Women's Asia Cup."
  },
  {
-  "q": "What is the name of the final Project 17A frigate recently received by the Indian Navy from GRSE?",
+  "q": "Which final Project 17A stealth frigate was recently received by India?",
   "options": [
    "INS Nilgiri",
-   "INS Vindhyagiri",
    "INS Udaygiri",
+   "INS Vindhyagiri",
    "INS Taragiri"
   ],
-  "answer": 1,
-  "why": "The Indian Navy received the final Project 17A frigate named Vindhyagiri."
- },
- {
-  "q": "According to a recent announcement by the Defence Secretary, India has emerged as the third-largest arms exporter to which region?",
-  "options": [
-   "Africa",
-   "Europe",
-   "Latin America",
-   "Southeast Asia"
-  ],
-  "answer": 1,
-  "why": "India has emerged as the third-largest arms exporter to Europe."
- },
- {
-  "q": "Which organization recently cut the daily Cash Reserve Ratio (CRR) maintenance requirement to 90%?",
-  "options": [
-   "State Bank of India",
-   "Ministry of Finance",
-   "Reserve Bank of India",
-   "NITI Aayog"
-  ],
   "answer": 2,
-  "why": "The RBI cut the daily CRR maintenance requirement to 90%."
+  "why": "India officially received the INS Vindhyagiri, which is the final Project 17A stealth frigate."
  },
  {
-  "q": "A pond heron tested positive for avian influenza in which city?",
+  "q": "In which country has India recently operationalised its resident mission?",
   "options": [
-   "Coimbatore",
-   "Mysuru",
-   "Kochi",
-   "Madurai"
+   "Costa Rica",
+   "Panama",
+   "Colombia",
+   "Chile"
   ],
   "answer": 0,
-  "why": "A pond heron found dead in Coimbatore tested positive for avian influenza."
+  "why": "India recently operationalised its resident diplomatic mission in Costa Rica."
+ },
+ {
+  "q": "Carlos Alcaraz powered which country into the Davis Cup final with a 2-0 win against Britain?",
+  "options": [
+   "France",
+   "Italy",
+   "Spain",
+   "Germany"
+  ],
+  "answer": 2,
+  "why": "Carlos Alcaraz helped Spain secure a spot in the Davis Cup final by defeating Britain."
+ },
+ {
+  "q": "Which squadron won the Commandant’s Banner and Champion Squadron Title at the Air Force Academy in 2026?",
+  "options": [
+   "Katre Squadron",
+   "Shergill Squadron",
+   "Arjan Squadron",
+   "Vayu Squadron"
+  ],
+  "answer": 0,
+  "why": "The Katre Squadron emerged victorious to win the Commandant's Banner at the Air Force Academy."
  }
 ]
