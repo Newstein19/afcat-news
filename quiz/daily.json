@@ -1,57 +1,57 @@
 [
  {
-  "q": "Who has been appointed to lead the India U19 team in the Women's Asia Cup?",
+  "q": "Which Indian Navy frigate, the seventh and final of its project, was recently received by the Navy?",
   "options": [
-   "Smriti Mandhana",
-   "Bhavika Ahire",
-   "Shafali Verma",
-   "Richa Ghosh"
+   "INS Shivalik",
+   "INS Vindhyagiri",
+   "INS Nilgiri",
+   "INS Udaygiri"
   ],
   "answer": 1,
-  "why": "Bhavika Ahire was appointed as the captain of the India U19 team for the Women's Asia Cup."
+  "why": "The Indian Navy received the seventh and final Project 17A frigate named Vindhyagiri."
  },
  {
-  "q": "Which final Project 17A stealth frigate was recently received by India?",
+  "q": "Where has Northeast India's first astro-tourism observatory recently been opened?",
   "options": [
-   "INS Nilgiri",
-   "INS Udaygiri",
-   "INS Vindhyagiri",
-   "INS Taragiri"
+   "Assam",
+   "Sikkim",
+   "Arunachal Pradesh",
+   "Meghalaya"
   ],
   "answer": 2,
-  "why": "India officially received the INS Vindhyagiri, which is the final Project 17A stealth frigate."
+  "why": "Northeast India's first astro-tourism observatory was established in Arunachal Pradesh."
  },
  {
-  "q": "In which country has India recently operationalised its resident mission?",
+  "q": "Which country did Italy defeat to win the Davis Cup final, guided by Lorenzo Musetti?",
   "options": [
-   "Costa Rica",
-   "Panama",
-   "Colombia",
-   "Chile"
-  ],
-  "answer": 0,
-  "why": "India recently operationalised its resident diplomatic mission in Costa Rica."
- },
- {
-  "q": "Carlos Alcaraz powered which country into the Davis Cup final with a 2-0 win against Britain?",
-  "options": [
-   "France",
-   "Italy",
    "Spain",
+   "France",
+   "Australia",
    "Germany"
   ],
-  "answer": 2,
-  "why": "Carlos Alcaraz helped Spain secure a spot in the Davis Cup final by defeating Britain."
+  "answer": 0,
+  "why": "Lorenzo Musetti guided Italy to victory over Spain in the Davis Cup final."
  },
  {
-  "q": "Which squadron won the Commandant’s Banner and Champion Squadron Title at the Air Force Academy in 2026?",
+  "q": "Lt Gen Amit Kabthiyal recently reviewed the operational preparedness of which division of the Indian Army?",
   "options": [
-   "Katre Squadron",
-   "Shergill Squadron",
-   "Arjan Squadron",
-   "Vayu Squadron"
+   "Iron Division",
+   "Golden Arrow Division",
+   "Red Eagle Division",
+   "Black Cat Division"
   ],
-  "answer": 0,
-  "why": "The Katre Squadron emerged victorious to win the Commandant's Banner at the Air Force Academy."
+  "answer": 1,
+  "why": "Lt Gen Amit Kabthiyal reviewed the operational preparedness of the Indian Army's Golden Arrow Division."
+ },
+ {
+  "q": "What is the approximate total worth of the defence acquisition proposals recently cleared by the Defence Acquisition Council (DAC)?",
+  "options": [
+   "Rs 50,000 crore",
+   "Rs 85,000 crore",
+   "Rs 1.10 lakh crore",
+   "Rs 2.50 lakh crore"
+  ],
+  "answer": 2,
+  "why": "The DAC cleared defence acquisition proposals worth Rs 1.10 lakh crore."
  }
 ]
