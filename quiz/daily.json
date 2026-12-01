@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian Navy frigate, the seventh and final of its project, was recently received by the Navy?",
+  "q": "Which state's Private Universities Knowledge Valley Bill recently sparked a debate and was referred to a subject committee?",
   "options": [
-   "INS Shivalik",
-   "INS Vindhyagiri",
-   "INS Nilgiri",
-   "INS Udaygiri"
+   "Karnataka",
+   "Kerala",
+   "Tamil Nadu",
+   "Andhra Pradesh"
   ],
   "answer": 1,
-  "why": "The Indian Navy received the seventh and final Project 17A frigate named Vindhyagiri."
+  "why": "Keralam's private universities Knowledge Valley Bill sparked debate in the state assembly."
  },
  {
-  "q": "Where has Northeast India's first astro-tourism observatory recently been opened?",
+  "q": "According to recent statements by the Navy Chief, what is India's warship production gap compared to China?",
   "options": [
-   "Assam",
-   "Sikkim",
-   "Arunachal Pradesh",
-   "Meghalaya"
+   "4x",
+   "6x",
+   "8x",
+   "10x"
   ],
   "answer": 2,
-  "why": "Northeast India's first astro-tourism observatory was established in Arunachal Pradesh."
+  "why": "The Navy Chief highlighted an 8x warship production gap with China."
  },
  {
-  "q": "Which country did Italy defeat to win the Davis Cup final, guided by Lorenzo Musetti?",
+  "q": "Which bills were recently passed in the Lok Sabha during a special Parliament session before it was adjourned till December 3?",
   "options": [
-   "Spain",
-   "France",
-   "Australia",
-   "Germany"
+   "Delimitation, Women's Quota and Union Territories Bills",
+   "Uniform Civil Code and Women's Quota Bills",
+   "Banking Privatisation and Delimitation Bills",
+   "Data Protection and Women's Quota Bills"
   ],
   "answer": 0,
-  "why": "Lorenzo Musetti guided Italy to victory over Spain in the Davis Cup final."
+  "why": "The Lok Sabha passed the Delimitation, Women's Quota and UTs Bills during the special session."
  },
  {
-  "q": "Lt Gen Amit Kabthiyal recently reviewed the operational preparedness of which division of the Indian Army?",
+  "q": "By what percentage did the Centre’s GST collections jump in November due to festive season activity?",
   "options": [
-   "Iron Division",
-   "Golden Arrow Division",
-   "Red Eagle Division",
-   "Black Cat Division"
-  ],
-  "answer": 1,
-  "why": "Lt Gen Amit Kabthiyal reviewed the operational preparedness of the Indian Army's Golden Arrow Division."
- },
- {
-  "q": "What is the approximate total worth of the defence acquisition proposals recently cleared by the Defence Acquisition Council (DAC)?",
-  "options": [
-   "Rs 50,000 crore",
-   "Rs 85,000 crore",
-   "Rs 1.10 lakh crore",
-   "Rs 2.50 lakh crore"
+   "12%",
+   "20%",
+   "27%",
+   "32%"
   ],
   "answer": 2,
-  "why": "The DAC cleared defence acquisition proposals worth Rs 1.10 lakh crore."
+  "why": "Centre's GST collections jumped by 27% to ₹2.16 lakh crore in November."
+ },
+ {
+  "q": "Which endangered animal species was recently reported to be endangered by a highway in Rameswaram?",
+  "options": [
+   "Nilgiri Tahr",
+   "Ornamental Tarantula",
+   "Lion-tailed Macaque",
+   "Malabar Civet"
+  ],
+  "answer": 1,
+  "why": "A new highway endangers the ornamental tarantula which is already on the verge of extinction in Rameswaram."
  }
 ]
