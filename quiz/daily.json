@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which state's Private Universities Knowledge Valley Bill recently sparked a debate and was referred to a subject committee?",
+  "q": "What is the new name of the building that now serves as the Indian Army headquarters, replacing the historic South Block?",
   "options": [
-   "Karnataka",
-   "Kerala",
-   "Tamil Nadu",
-   "Andhra Pradesh"
-  ],
-  "answer": 1,
-  "why": "Keralam's private universities Knowledge Valley Bill sparked debate in the state assembly."
- },
- {
-  "q": "According to recent statements by the Navy Chief, what is India's warship production gap compared to China?",
-  "options": [
-   "4x",
-   "6x",
-   "8x",
-   "10x"
-  ],
-  "answer": 2,
-  "why": "The Navy Chief highlighted an 8x warship production gap with China."
- },
- {
-  "q": "Which bills were recently passed in the Lok Sabha during a special Parliament session before it was adjourned till December 3?",
-  "options": [
-   "Delimitation, Women's Quota and Union Territories Bills",
-   "Uniform Civil Code and Women's Quota Bills",
-   "Banking Privatisation and Delimitation Bills",
-   "Data Protection and Women's Quota Bills"
+   "Shaurya Bhawan",
+   "Vijay Bhawan",
+   "Parakram Bhawan",
+   "Ekta Bhawan"
   ],
   "answer": 0,
-  "why": "The Lok Sabha passed the Delimitation, Women's Quota and UTs Bills during the special session."
+  "why": "The Indian Army shifted its headquarters to Shaurya Bhawan."
  },
  {
-  "q": "By what percentage did the Centre’s GST collections jump in November due to festive season activity?",
+  "q": "Who assumed charge as the 31st Army chief and unveiled the 'VIJAY' vision for a technology-driven force?",
   "options": [
-   "12%",
-   "20%",
-   "27%",
-   "32%"
+   "General Manoj Pande",
+   "General Upendra Dwivedi",
+   "General Dhiraj Seth",
+   "General Anil Chauhan"
   ],
   "answer": 2,
-  "why": "Centre's GST collections jumped by 27% to ₹2.16 lakh crore in November."
+  "why": "General Dhiraj Seth assumed charge as the 31st Army chief."
  },
  {
-  "q": "Which endangered animal species was recently reported to be endangered by a highway in Rameswaram?",
+  "q": "According to the Defence Secretary, India has emerged as which largest arms exporter to Europe?",
   "options": [
-   "Nilgiri Tahr",
-   "Ornamental Tarantula",
-   "Lion-tailed Macaque",
-   "Malabar Civet"
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "answer": 2,
+  "why": "India has emerged as the third-largest arms exporter to Europe."
+ },
+ {
+  "q": "By how much were commercial LPG prices per cylinder hiked starting December 1?",
+  "options": [
+   "₹10",
+   "₹20",
+   "₹50",
+   "₹100"
   ],
   "answer": 1,
-  "why": "A new highway endangers the ornamental tarantula which is already on the verge of extinction in Rameswaram."
+  "why": "Commercial LPG prices were hiked by ₹20 per cylinder."
+ },
+ {
+  "q": "By what percentage did India's coal production rise in November to reach 96.6 million tonnes?",
+  "options": [
+   "2.1%",
+   "4.2%",
+   "6.5%",
+   "9.3%"
+  ],
+  "answer": 1,
+  "why": "India's coal production rose by 4.2% to 96.6 MT in November."
  }
 ]
