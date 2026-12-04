@@ -1,57 +1,57 @@
 [
  {
-  "q": "What is the new name of the building that now serves as the Indian Army headquarters, replacing the historic South Block?",
+  "q": "Where was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
   "options": [
-   "Shaurya Bhawan",
-   "Vijay Bhawan",
-   "Parakram Bhawan",
-   "Ekta Bhawan"
-  ],
-  "answer": 0,
-  "why": "The Indian Army shifted its headquarters to Shaurya Bhawan."
- },
- {
-  "q": "Who assumed charge as the 31st Army chief and unveiled the 'VIJAY' vision for a technology-driven force?",
-  "options": [
-   "General Manoj Pande",
-   "General Upendra Dwivedi",
-   "General Dhiraj Seth",
-   "General Anil Chauhan"
-  ],
-  "answer": 2,
-  "why": "General Dhiraj Seth assumed charge as the 31st Army chief."
- },
- {
-  "q": "According to the Defence Secretary, India has emerged as which largest arms exporter to Europe?",
-  "options": [
-   "First",
-   "Second",
-   "Third",
-   "Fourth"
-  ],
-  "answer": 2,
-  "why": "India has emerged as the third-largest arms exporter to Europe."
- },
- {
-  "q": "By how much were commercial LPG prices per cylinder hiked starting December 1?",
-  "options": [
-   "₹10",
-   "₹20",
-   "₹50",
-   "₹100"
+   "New Delhi",
+   "Jaipur",
+   "Dar es Salaam",
+   "Mumbai"
   ],
   "answer": 1,
-  "why": "Commercial LPG prices were hiked by ₹20 per cylinder."
+  "why": "The 5th India-Tanzania JDCC meeting concluded in Jaipur, Rajasthan."
  },
  {
-  "q": "By what percentage did India's coal production rise in November to reach 96.6 million tonnes?",
+  "q": "In which city did the Southern Naval Command stage its Navy Day operational demonstration?",
   "options": [
-   "2.1%",
-   "4.2%",
-   "6.5%",
-   "9.3%"
+   "Visakhapatnam",
+   "Mumbai",
+   "Kochi",
+   "Panaji"
+  ],
+  "answer": 2,
+  "why": "The operational demonstration was staged at Ernakulam Wharf in Kochi, Kerala."
+ },
+ {
+  "q": "Bandipur Tiger Reserve, recently in the news for black panther sightings, is located in which Indian state?",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Madhya Pradesh",
+   "Karnataka"
+  ],
+  "answer": 3,
+  "why": "Bandipur Tiger Reserve is located in Karnataka."
+ },
+ {
+  "q": "What is the total outlay of the Central Government project launched to build critical mineral processing parks across four states?",
+  "options": [
+   "₹250 crore",
+   "₹500 crore",
+   "₹1,000 crore",
+   "₹750 crore"
   ],
   "answer": 1,
-  "why": "India's coal production rose by 4.2% to 96.6 MT in November."
+  "why": "The Centre approved a ₹500-crore project to set up critical mineral processing parks."
+ },
+ {
+  "q": "How many frontline warships were deployed by the Indian Navy in the Western Arabian Sea to safeguard maritime trade?",
+  "options": [
+   "10",
+   "15",
+   "20",
+   "25"
+  ],
+  "answer": 2,
+  "why": "The Indian Navy deployed 20 frontline warships to protect commercial vessels in the Western Arabian Sea."
  }
 ]
