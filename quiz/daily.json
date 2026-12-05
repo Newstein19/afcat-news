@@ -1,57 +1,57 @@
 [
  {
-  "q": "Where was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
+  "q": "Which state's Alappuzha district issued a high health alert following the death of an 11-year-old due to suspected amoebic meningoencephalitis?",
   "options": [
-   "New Delhi",
-   "Jaipur",
-   "Dar es Salaam",
-   "Mumbai"
-  ],
-  "answer": 1,
-  "why": "The 5th India-Tanzania JDCC meeting concluded in Jaipur, Rajasthan."
- },
- {
-  "q": "In which city did the Southern Naval Command stage its Navy Day operational demonstration?",
-  "options": [
-   "Visakhapatnam",
-   "Mumbai",
-   "Kochi",
-   "Panaji"
-  ],
-  "answer": 2,
-  "why": "The operational demonstration was staged at Ernakulam Wharf in Kochi, Kerala."
- },
- {
-  "q": "Bandipur Tiger Reserve, recently in the news for black panther sightings, is located in which Indian state?",
-  "options": [
+   "Karnataka",
    "Kerala",
    "Tamil Nadu",
-   "Madhya Pradesh",
-   "Karnataka"
-  ],
-  "answer": 3,
-  "why": "Bandipur Tiger Reserve is located in Karnataka."
- },
- {
-  "q": "What is the total outlay of the Central Government project launched to build critical mineral processing parks across four states?",
-  "options": [
-   "₹250 crore",
-   "₹500 crore",
-   "₹1,000 crore",
-   "₹750 crore"
+   "Goa"
   ],
   "answer": 1,
-  "why": "The Centre approved a ₹500-crore project to set up critical mineral processing parks."
+  "why": "An 11-year-old boy died of suspected amoebic meningoencephalitis in Alappuzha, Kerala."
  },
  {
-  "q": "How many frontline warships were deployed by the Indian Navy in the Western Arabian Sea to safeguard maritime trade?",
+  "q": "By how many basis points did the Reserve Bank of India (RBI) raise the repo rate to reach 6%?",
   "options": [
-   "10",
-   "15",
-   "20",
-   "25"
+   "25 bps",
+   "50 bps",
+   "75 bps",
+   "100 bps"
+  ],
+  "answer": 1,
+  "why": "The RBI hiked the repo rate by 50 basis points to 6%."
+ },
+ {
+  "q": "What is India's revised real GDP growth projection for FY27 as announced by the RBI?",
+  "options": [
+   "7.1%",
+   "7.3%",
+   "7.5%",
+   "7.8%"
   ],
   "answer": 2,
-  "why": "The Indian Navy deployed 20 frontline warships to protect commercial vessels in the Western Arabian Sea."
+  "why": "The RBI revised India's FY27 real GDP growth projection upward from 7.1% to 7.5%."
+ },
+ {
+  "q": "Where was the Navy Day 2026 grand ceremony and display commemorated?",
+  "options": [
+   "India Gate, New Delhi",
+   "Gateway of India, Mumbai",
+   "HMDA Grounds, Hyderabad",
+   "Kochi Coast, Kerala"
+  ],
+  "answer": 1,
+  "why": "Navy Day 2026 was celebrated with a grand ceremony and display at the Gateway of India in Mumbai."
+ },
+ {
+  "q": "Which country recently presented a $194-billion project pipeline to attract international investors in energy and smart cities?",
+  "options": [
+   "Indonesia",
+   "Vietnam",
+   "Malaysia",
+   "Philippines"
+  ],
+  "answer": 0,
+  "why": "Indonesia presented a massive $194-billion project pipeline to court global investors."
  }
 ]
