@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which state's Alappuzha district issued a high health alert following the death of an 11-year-old due to suspected amoebic meningoencephalitis?",
+  "q": "Two Indian Air Force officers recently achieved top academic honours at the defence college of which country?",
   "options": [
-   "Karnataka",
-   "Kerala",
-   "Tamil Nadu",
-   "Goa"
+   "United Kingdom",
+   "Australia",
+   "United States",
+   "France"
   ],
   "answer": 1,
-  "why": "An 11-year-old boy died of suspected amoebic meningoencephalitis in Alappuzha, Kerala."
+  "why": "Two IAF officers earned top academic honours at the Australian Defence College."
  },
  {
-  "q": "By how many basis points did the Reserve Bank of India (RBI) raise the repo rate to reach 6%?",
+  "q": "An iconic painting depicting the 1971 surrender of Pakistani forces was returned to the Army Chief's office ahead of which commemorative day?",
   "options": [
-   "25 bps",
-   "50 bps",
-   "75 bps",
-   "100 bps"
+   "Kargil Vijay Diwas",
+   "Vijay Diwas",
+   "Army Day",
+   "Air Force Day"
   ],
   "answer": 1,
-  "why": "The RBI hiked the repo rate by 50 basis points to 6%."
+  "why": "Vijay Diwas commemorates India's historic victory and Pakistan's surrender in the 1971 war."
  },
  {
-  "q": "What is India's revised real GDP growth projection for FY27 as announced by the RBI?",
+  "q": "Which country won its third CONCACAF Women's Championship title by defeating Jamaica 3-1?",
   "options": [
-   "7.1%",
-   "7.3%",
-   "7.5%",
-   "7.8%"
+   "United States",
+   "Mexico",
+   "Canada",
+   "Costa Rica"
   ],
   "answer": 2,
-  "why": "The RBI revised India's FY27 real GDP growth projection upward from 7.1% to 7.5%."
+  "why": "Canada defeated Jamaica 3-1 to secure its third CONCACAF Women's Championship."
  },
  {
-  "q": "Where was the Navy Day 2026 grand ceremony and display commemorated?",
+  "q": "Following a recent 50-basis-point hike by the Reserve Bank of India (RBI), what is the benchmark repo rate?",
   "options": [
-   "India Gate, New Delhi",
-   "Gateway of India, Mumbai",
-   "HMDA Grounds, Hyderabad",
-   "Kochi Coast, Kerala"
+   "5.50%",
+   "5.75%",
+   "6.00%",
+   "6.25%"
+  ],
+  "answer": 2,
+  "why": "The RBI raised the benchmark repo rate by 50 basis points to reach 6%."
+ },
+ {
+  "q": "The Syed Mushtaq Ali Trophy is a premier domestic tournament in India for which sport?",
+  "options": [
+   "Football",
+   "Cricket",
+   "Hockey",
+   "Badminton"
   ],
   "answer": 1,
-  "why": "Navy Day 2026 was celebrated with a grand ceremony and display at the Gateway of India in Mumbai."
- },
- {
-  "q": "Which country recently presented a $194-billion project pipeline to attract international investors in energy and smart cities?",
-  "options": [
-   "Indonesia",
-   "Vietnam",
-   "Malaysia",
-   "Philippines"
-  ],
-  "answer": 0,
-  "why": "Indonesia presented a massive $194-billion project pipeline to court global investors."
+  "why": "The Syed Mushtaq Ali Trophy is India's annual domestic Twenty20 cricket competition."
  }
 ]

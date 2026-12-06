@@ -1,112 +1,112 @@
 [
  {
-  "q": "Who is the Indian chess grandmaster competing in the World Chess Championship against in-form Sindarov?",
+  "q": "What is the name of the new headquarters building of the Indian Army that replaces the historic South Block?",
   "options": [
-   "Praggnanandhaa R",
-   "D. Gukesh",
-   "Viswanathan Anand",
-   "Arjun Erigaisi"
+   "Sena Bhawan",
+   "Shaurya Bhawan",
+   "Vijay Bhawan",
+   "Raksha Bhawan"
   ],
   "answer": 1,
-  "why": "D. Gukesh is playing in the World Chess Championship."
+  "why": "The Indian Army shifted its headquarters to a new facility named Shaurya Bhawan."
  },
  {
-  "q": "Which country did India recently operationalise its resident mission in?",
+  "q": "Which seventh and final Project 17A frigate was recently received by the Indian Navy?",
   "options": [
-   "Costa Rica",
-   "Panama",
-   "Fiji",
-   "Chile"
-  ],
-  "answer": 0,
-  "why": "India operationalised its resident mission in Costa Rica."
- },
- {
-  "q": "What is the traditional stick-fighting martial art from Telangana that was featured at Khelo India?",
-  "options": [
-   "Kalarippayattu",
-   "Silambam",
-   "Karra samu",
-   "Thang-ta"
+   "INS Nilgiri",
+   "INS Himgiri",
+   "INS Vindhyagiri",
+   "INS Taragiri"
   ],
   "answer": 2,
-  "why": "Telangana's traditional martial art 'Karra samu' took center stage at Khelo India."
+  "why": "Vindhyagiri is the seventh and final stealth frigate under Project 17A for the Indian Navy."
  },
  {
-  "q": "Which country's navy participated alongside the Indian Army in the joint military exercise held in Rupandehi / Saljhandi?",
+  "q": "In which city did the Indian Army organize a Vijay Diwas bike rally to commemorate the 1971 Victory?",
   "options": [
-   "Bhutan",
+   "Kolkata",
+   "New Delhi",
+   "Pune",
+   "Lucknow"
+  ],
+  "answer": 0,
+  "why": "The Indian Army conducted a commemorative motorcycle rally in Kolkata to mark the 1971 victory anniversary."
+ },
+ {
+  "q": "Where did the 5th India-Tanzania Joint Defence Cooperation Committee Meeting conclude?",
+  "options": [
+   "New Delhi",
+   "Jaipur",
+   "Dar es Salaam",
+   "Zanzibar"
+  ],
+  "answer": 1,
+  "why": "The 5th India-Tanzania Joint Defence Cooperation Committee Meeting was held in Jaipur."
+ },
+ {
+  "q": "Where in Northeast India was the region's first astro-tourism observatory established?",
+  "options": [
+   "Sikkim",
+   "Meghalaya",
+   "Assam",
+   "Arunachal Pradesh"
+  ],
+  "answer": 3,
+  "why": "Northeast India's first astro-tourism observatory was launched in Arunachal Pradesh."
+ },
+ {
+  "q": "According to the Defence Secretary, India has emerged as the third-largest arms exporter to which region?",
+  "options": [
+   "Africa",
+   "Europe",
+   "Southeast Asia",
+   "Middle East"
+  ],
+  "answer": 1,
+  "why": "The Defence Secretary stated that India has emerged as the third-largest arms exporter to Europe."
+ },
+ {
+  "q": "Which country recently urged India to initiate formal discussions on the Ganga Water Treaty?",
+  "options": [
    "Nepal",
+   "Bhutan",
    "Bangladesh",
-   "Sri Lanka"
-  ],
-  "answer": 1,
-  "why": "The India-Nepal joint military exercise (Surya Kiran) took place between the Indian and Nepali armies."
- },
- {
-  "q": "Which final Project 17A frigate was recently received by the Indian Navy from GRSE?",
-  "options": [
-   "Nilgiri",
-   "Udaygiri",
-   "Vindhyagiri",
-   "Taragiri"
+   "Myanmar"
   ],
   "answer": 2,
-  "why": "The Indian Navy received the final Project 17A frigate named Vindhyagiri."
+  "why": "Bangladesh's Water Resources Ministry called on India to commence formal negotiations on the Ganga Water Treaty."
  },
  {
-  "q": "Who assumed charge as the 31st Army chief and unveiled the 'VIJAY' vision?",
+  "q": "Which state is completing land acquisition for establishing ₹500-crore critical mineral parks?",
   "options": [
-   "General Manoj Pande",
-   "General Upendra Dwivedi",
-   "General Dhiraj Seth",
-   "General Anil Chauhan"
-  ],
-  "answer": 2,
-  "why": "General Dhiraj Seth assumed charge as the 31st Army chief."
- },
- {
-  "q": "According to the Defence Secretary, India has emerged as the ________ largest arms exporter to Europe.",
-  "options": [
-   "Second",
-   "Third",
-   "Fourth",
-   "Fifth"
-  ],
-  "answer": 1,
-  "why": "India has emerged as the third-largest arms exporter to Europe."
- },
- {
-  "q": "Which city's metro network facilitated the quick transportation of a donor heart from Goraguntepalya to Bommasandra?",
-  "options": [
-   "Chennai Metro",
-   "Kolkata Metro",
-   "Bengaluru Metro",
-   "Delhi Metro"
-  ],
-  "answer": 2,
-  "why": "Bengaluru Metro facilitated the transportation of the donor heart."
- },
- {
-  "q": "Which country voted to end its 'nuclear-free homeland' policy and reopen the door to nuclear power use?",
-  "options": [
-   "Japan",
-   "Taiwan",
-   "South Korea",
-   "Germany"
-  ],
-  "answer": 1,
-  "why": "Taiwan voted to end its 'nuclear-free homeland' policy."
- },
- {
-  "q": "Which financial institutions retained their Domestic Systemically Important Banks (D-SIB) status as per the RBI?",
-  "options": [
-   "SBI, HDFC Bank, and ICICI Bank",
-   "PNB, Axis Bank, and SBI",
-   "ICICI Bank, Kotak Mahindra, and HDFC Bank",
-   "SBI, PNB, and Bank of Baroda"
+   "Andhra Pradesh",
+   "Rajasthan",
+   "Gujarat",
+   "Jharkhand"
   ],
   "answer": 0,
-  "why": "SBI, HDFC Bank, and ICICI Bank retained their D-SIB status."
+  "why": "Andhra Pradesh is nearing completion of land acquisition for ₹500-crore critical mineral parks."
+ },
+ {
+  "q": "Which two teams qualified for the final of the Syed Mushtaq Ali Trophy domestic T20 tournament?",
+  "options": [
+   "Mumbai and Delhi",
+   "Karnataka and Tamil Nadu",
+   "Andhra and Baroda",
+   "Punjab and Saurashtra"
+  ],
+  "answer": 2,
+  "why": "Andhra and Baroda qualified for the final of the domestic Syed Mushtaq Ali Trophy."
+ },
+ {
+  "q": "At which location did the Indian Navy conduct its Operational Demonstration?",
+  "options": [
+   "Visakhapatnam",
+   "Ernakulam wharf",
+   "Chennai port",
+   "Karwar base"
+  ],
+  "answer": 1,
+  "why": "The Indian Navy conducted an operational demonstration at the Ernakulam wharf in Kochi, Kerala."
  }
 ]
