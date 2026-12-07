@@ -1,57 +1,57 @@
 [
  {
-  "q": "Two Indian Air Force officers recently achieved top academic honours at the defence college of which country?",
+  "q": "Which Indian state's Assembly recently ratified the Constitution (132nd Amendment) Bill, 2026?",
   "options": [
-   "United Kingdom",
-   "Australia",
-   "United States",
-   "France"
+   "Kerala",
+   "Madhya Pradesh",
+   "Telangana",
+   "Maharashtra"
   ],
   "answer": 1,
-  "why": "Two IAF officers earned top academic honours at the Australian Defence College."
+  "why": "The Madhya Pradesh Assembly ratified the Constitution (132nd Amendment) Bill, 2026."
  },
  {
-  "q": "An iconic painting depicting the 1971 surrender of Pakistani forces was returned to the Army Chief's office ahead of which commemorative day?",
+  "q": "By how many basis points did the Reserve Bank of India (RBI) hike the repo rate in recent financial updates?",
   "options": [
-   "Kargil Vijay Diwas",
-   "Vijay Diwas",
-   "Army Day",
-   "Air Force Day"
+   "25 bps",
+   "50 bps",
+   "75 bps",
+   "100 bps"
   ],
   "answer": 1,
-  "why": "Vijay Diwas commemorates India's historic victory and Pakistan's surrender in the 1971 war."
+  "why": "The RBI hiked the repo rate by 50 basis points to reach 6%."
  },
  {
-  "q": "Which country won its third CONCACAF Women's Championship title by defeating Jamaica 3-1?",
+  "q": "Which sports team recently pulled out of the Hockey India League (HIL) ahead of the mini auction?",
   "options": [
-   "United States",
-   "Mexico",
-   "Canada",
-   "Costa Rica"
+   "Shrachi Bengal Tigers",
+   "Delhi Warriors",
+   "Punjab Strikers",
+   "Bengaluru Blasters"
+  ],
+  "answer": 0,
+  "why": "Shrachi Bengal Tigers officially pulled out of the Hockey India League before the mini auction."
+ },
+ {
+  "q": "What is the name of the indigenously designed and constructed vessel that the Indian Navy scheduled for commissioning in Mumbai?",
+  "options": [
+   "INS Vikrant",
+   "DSC A21",
+   "INS Vagir",
+   "Nistar"
+  ],
+  "answer": 1,
+  "why": "The Indian Navy scheduled the commissioning of the indigenously built DSC A21 in Mumbai."
+ },
+ {
+  "q": "Which state government launched 'Operation Soundarya' to enforce mandatory registration for the sale of cosmetics?",
+  "options": [
+   "Karnataka",
+   "Tamil Nadu",
+   "Kerala",
+   "Andhra Pradesh"
   ],
   "answer": 2,
-  "why": "Canada defeated Jamaica 3-1 to secure its third CONCACAF Women's Championship."
- },
- {
-  "q": "Following a recent 50-basis-point hike by the Reserve Bank of India (RBI), what is the benchmark repo rate?",
-  "options": [
-   "5.50%",
-   "5.75%",
-   "6.00%",
-   "6.25%"
-  ],
-  "answer": 2,
-  "why": "The RBI raised the benchmark repo rate by 50 basis points to reach 6%."
- },
- {
-  "q": "The Syed Mushtaq Ali Trophy is a premier domestic tournament in India for which sport?",
-  "options": [
-   "Football",
-   "Cricket",
-   "Hockey",
-   "Badminton"
-  ],
-  "answer": 1,
-  "why": "The Syed Mushtaq Ali Trophy is India's annual domestic Twenty20 cricket competition."
+  "why": "Kerala initiated 'Operation Soundarya' requiring mandatory registration for selling cosmetics."
  }
 ]
