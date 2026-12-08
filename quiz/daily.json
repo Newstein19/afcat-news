@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian state's Assembly recently ratified the Constitution (132nd Amendment) Bill, 2026?",
+  "q": "Which state has reported deaths due to the Nipah virus outbreak, leading to an alert in neighboring Andhra Pradesh?",
   "options": [
    "Kerala",
-   "Madhya Pradesh",
    "Telangana",
-   "Maharashtra"
-  ],
-  "answer": 1,
-  "why": "The Madhya Pradesh Assembly ratified the Constitution (132nd Amendment) Bill, 2026."
- },
- {
-  "q": "By how many basis points did the Reserve Bank of India (RBI) hike the repo rate in recent financial updates?",
-  "options": [
-   "25 bps",
-   "50 bps",
-   "75 bps",
-   "100 bps"
-  ],
-  "answer": 1,
-  "why": "The RBI hiked the repo rate by 50 basis points to reach 6%."
- },
- {
-  "q": "Which sports team recently pulled out of the Hockey India League (HIL) ahead of the mini auction?",
-  "options": [
-   "Shrachi Bengal Tigers",
-   "Delhi Warriors",
-   "Punjab Strikers",
-   "Bengaluru Blasters"
-  ],
-  "answer": 0,
-  "why": "Shrachi Bengal Tigers officially pulled out of the Hockey India League before the mini auction."
- },
- {
-  "q": "What is the name of the indigenously designed and constructed vessel that the Indian Navy scheduled for commissioning in Mumbai?",
-  "options": [
-   "INS Vikrant",
-   "DSC A21",
-   "INS Vagir",
-   "Nistar"
-  ],
-  "answer": 1,
-  "why": "The Indian Navy scheduled the commissioning of the indigenously built DSC A21 in Mumbai."
- },
- {
-  "q": "Which state government launched 'Operation Soundarya' to enforce mandatory registration for the sale of cosmetics?",
-  "options": [
    "Karnataka",
-   "Tamil Nadu",
-   "Kerala",
-   "Andhra Pradesh"
+   "Tamil Nadu"
+  ],
+  "answer": 1,
+  "why": "The news reports confirmed Nipah-related deaths in Jagtial, Telangana."
+ },
+ {
+  "q": "What is the name of the second indigenously built Diving Support Craft (DSC) recently commissioned by the Indian Navy?",
+  "options": [
+   "DSC A20",
+   "DSC A21",
+   "INS Vikrant",
+   "INS Arighat"
+  ],
+  "answer": 1,
+  "why": "The Indian Navy commissioned the second indigenous Diving Support Craft DSC A21 in Mumbai."
+ },
+ {
+  "q": "Which Indian Grandmaster secured a crucial win in Game 11 of the World Chess Championship?",
+  "options": [
+   "Viswanathan Anand",
+   "Vidit Gujrathi",
+   "Gukesh",
+   "Praggnanandhaa"
   ],
   "answer": 2,
-  "why": "Kerala initiated 'Operation Soundarya' requiring mandatory registration for selling cosmetics."
+  "why": "Gukesh secured a crucial win with the black pieces in Game 11 of the World Chess Championship."
+ },
+ {
+  "q": "The RBI has proposed which new funding route for commercial banks?",
+  "options": [
+   "Green Bonds",
+   "General-purpose bonds",
+   "Sovereign Gold Bonds",
+   "Masala Bonds"
+  ],
+  "answer": 1,
+  "why": "The RBI proposed general-purpose bonds as a new funding mechanism for commercial banks."
+ },
+ {
+  "q": "What type of military aircraft did China recently unveil to improve its submarine hunting capabilities?",
+  "options": [
+   "J-20",
+   "Z-20F",
+   "Su-57",
+   "Rafale-M"
+  ],
+  "answer": 1,
+  "why": "China unveiled the Z-20F military aircraft specifically to enhance submarine hunting to protect its aircraft carriers."
  }
 ]
