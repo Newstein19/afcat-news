@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which state has reported deaths due to the Nipah virus outbreak, leading to an alert in neighboring Andhra Pradesh?",
+  "q": "Which new Diving Support Craft (DSC) was recently commissioned by the Indian Navy in Mumbai?",
+  "options": [
+   "DSC A15",
+   "DSC A21",
+   "DSC A30",
+   "DSC A45"
+  ],
+  "answer": 1,
+  "why": "The Indian Navy commissioned its second indigenously built Diving Support Craft, DSC A21."
+ },
+ {
+  "q": "Which country's defense bill recently included provisions to improve intelligence ties with India and Vietnam?",
+  "options": [
+   "Russia",
+   "France",
+   "United States",
+   "United Kingdom"
+  ],
+  "answer": 2,
+  "why": "The U.S. mega defence bill includes provisions to improve intelligence ties with India and Vietnam."
+ },
+ {
+  "q": "Rupesh, who recently clinched his fifth Ironman title, is a native of which Indian state?",
+  "options": [
+   "Kerala",
+   "Karnataka",
+   "Maharashtra",
+   "Tamil Nadu"
+  ],
+  "answer": 0,
+  "why": "Keralam native Rupesh clinches fifth Ironman title."
+ },
+ {
+  "q": "Health officials in which state recently issued an alert regarding the Nipah virus in the Jagtial district?",
   "options": [
    "Kerala",
    "Telangana",
-   "Karnataka",
-   "Tamil Nadu"
+   "Andhra Pradesh",
+   "Karnataka"
   ],
   "answer": 1,
-  "why": "The news reports confirmed Nipah-related deaths in Jagtial, Telangana."
+  "why": "Health officials in Telangana's Jagtial district issued a Nipah virus alert."
  },
  {
-  "q": "What is the name of the second indigenously built Diving Support Craft (DSC) recently commissioned by the Indian Navy?",
+  "q": "At which popular cultural event in Nagaland did an Indian Army soldier recently perform on the saxophone?",
   "options": [
-   "DSC A20",
-   "DSC A21",
-   "INS Vikrant",
-   "INS Arighat"
+   "Hornbill Festival",
+   "Moatsü Festival",
+   "Sekrenyi Festival",
+   "Aoling Festival"
   ],
-  "answer": 1,
-  "why": "The Indian Navy commissioned the second indigenous Diving Support Craft DSC A21 in Mumbai."
- },
- {
-  "q": "Which Indian Grandmaster secured a crucial win in Game 11 of the World Chess Championship?",
-  "options": [
-   "Viswanathan Anand",
-   "Vidit Gujrathi",
-   "Gukesh",
-   "Praggnanandhaa"
-  ],
-  "answer": 2,
-  "why": "Gukesh secured a crucial win with the black pieces in Game 11 of the World Chess Championship."
- },
- {
-  "q": "The RBI has proposed which new funding route for commercial banks?",
-  "options": [
-   "Green Bonds",
-   "General-purpose bonds",
-   "Sovereign Gold Bonds",
-   "Masala Bonds"
-  ],
-  "answer": 1,
-  "why": "The RBI proposed general-purpose bonds as a new funding mechanism for commercial banks."
- },
- {
-  "q": "What type of military aircraft did China recently unveil to improve its submarine hunting capabilities?",
-  "options": [
-   "J-20",
-   "Z-20F",
-   "Su-57",
-   "Rafale-M"
-  ],
-  "answer": 1,
-  "why": "China unveiled the Z-20F military aircraft specifically to enhance submarine hunting to protect its aircraft carriers."
+  "answer": 0,
+  "why": "An Indian Army soldier performed on the saxophone at Nagaland's Hornbill Festival."
  }
 ]
