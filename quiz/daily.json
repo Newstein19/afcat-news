@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which new Diving Support Craft (DSC) was recently commissioned by the Indian Navy in Mumbai?",
+  "q": "What is the name of India's indigenous gene therapy developed to offer hope of a cure for sickle cell patients?",
   "options": [
-   "DSC A15",
-   "DSC A21",
-   "DSC A30",
-   "DSC A45"
+   "BIRSA 101",
+   "SICKLE-GEN 50",
+   "VAIKUNTA 99",
+   "INDIGO THERAPY"
   ],
-  "answer": 1,
-  "why": "The Indian Navy commissioned its second indigenously built Diving Support Craft, DSC A21."
+  "answer": 0,
+  "why": "BIRSA 101 is the indigenous gene therapy developed for sickle cell disease."
  },
  {
-  "q": "Which country's defense bill recently included provisions to improve intelligence ties with India and Vietnam?",
+  "q": "Which Indian city is set to commission the Indian Navy's second indigenous diving support craft, DSC A21?",
   "options": [
-   "Russia",
-   "France",
-   "United States",
-   "United Kingdom"
+   "Visakhapatnam",
+   "Kochi",
+   "Mumbai",
+   "Chennai"
   ],
   "answer": 2,
-  "why": "The U.S. mega defence bill includes provisions to improve intelligence ties with India and Vietnam."
+  "why": "The Indian Navy is commissioning the second indigenous diving support craft DSC A21 in Mumbai."
  },
  {
-  "q": "Rupesh, who recently clinched his fifth Ironman title, is a native of which Indian state?",
+  "q": "Which IT company signed an agreement with the Sri Lankan government for their Unique Digital Identity project?",
   "options": [
-   "Kerala",
-   "Karnataka",
-   "Maharashtra",
-   "Tamil Nadu"
-  ],
-  "answer": 0,
-  "why": "Keralam native Rupesh clinches fifth Ironman title."
- },
- {
-  "q": "Health officials in which state recently issued an alert regarding the Nipah virus in the Jagtial district?",
-  "options": [
-   "Kerala",
-   "Telangana",
-   "Andhra Pradesh",
-   "Karnataka"
+   "TCS",
+   "Infosys",
+   "Wipro",
+   "HCL Technologies"
   ],
   "answer": 1,
-  "why": "Health officials in Telangana's Jagtial district issued a Nipah virus alert."
+  "why": "Infosys signed the agreement with the Sri Lankan government for the digital identity project."
  },
  {
-  "q": "At which popular cultural event in Nagaland did an Indian Army soldier recently perform on the saxophone?",
+  "q": "Which Indian warship recently hosted a deck reception attended by Gujarat Chief Minister Bhupendra Patel at Hazira Port?",
   "options": [
-   "Hornbill Festival",
-   "Moatsü Festival",
-   "Sekrenyi Festival",
-   "Aoling Festival"
+   "INS Vikrant",
+   "INS Surat",
+   "INS Kolkata",
+   "INS Kochi"
+  ],
+  "answer": 1,
+  "why": "The deck reception was held aboard the Indian Navy Warship INS Surat."
+ },
+ {
+  "q": "Under which government scheme has the BMTC recently awarded a contract for 1,650 electric buses?",
+  "options": [
+   "PM e-Drive scheme",
+   "FAME India Phase III",
+   "National Electric Mobility Mission",
+   "Green City Bus Scheme"
   ],
   "answer": 0,
-  "why": "An Indian Army soldier performed on the saxophone at Nagaland's Hornbill Festival."
+  "why": "BMTC awarded the contract for electric buses under the PM e-Drive scheme."
  }
 ]
