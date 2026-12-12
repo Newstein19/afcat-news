@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian company is leading the consortium that won the project for the Advanced Medium Combat Aircraft (AMCA)?",
+  "q": "Where was the Combined Graduation Parade (CGP) of the Indian Air Force held?",
   "options": [
-   "Tata Advanced Systems",
-   "Bharat Forge",
-   "Hindustan Aeronautics Limited",
-   "Larsen & Toubro"
-  ],
-  "answer": 1,
-  "why": "A Bharat Forge-led consortium has won the project for the AMCA."
- },
- {
-  "q": "The 5th India–Kenya Joint Defence Cooperation Committee meeting was held in which city?",
-  "options": [
-   "Nairobi",
-   "Mombasa",
-   "New Delhi",
-   "Mumbai"
-  ],
-  "answer": 2,
-  "why": "New Delhi hosted the 5th edition of the India-Kenya Joint Defence Cooperation Committee meeting."
- },
- {
-  "q": "Which public sector enterprise secured a ₹525 crore order from the Indian Navy for communication network maintenance?",
-  "options": [
-   "RailTel",
-   "Bharat Electronics Limited",
-   "BHEL",
-   "ITI Limited"
+   "Air Force Academy (AFA), Dundigal",
+   "Indian Military Academy (IMA), Dehradun",
+   "National Defence Academy (NDA), Pune",
+   "Air Force Technical College, Bengaluru"
   ],
   "answer": 0,
-  "why": "RailTel bagged the ₹525 crore order from the Indian Navy for maintaining their communication network."
+  "why": "The Combined Graduation Parade took place at the Air Force Academy in Dundigal, Hyderabad."
  },
  {
-  "q": "How many lesser-known Himalayan species is the WWF spotlighting across three countries?",
+  "q": "The Indian Army observed the 79th martyrdom anniversary of Victoria Cross and Maha Vir Chakra recipient Jemadar Nand Singh in which district?",
   "options": [
-   "10",
-   "15",
-   "19",
-   "25"
+   "Kupwara",
+   "Baramulla",
+   "Poonch",
+   "Rajouri"
   ],
-  "answer": 2,
-  "why": "The WWF is currently highlighting 19 lesser-known Himalayan species."
+  "answer": 1,
+  "why": "The Indian Army commemorated Jemadar Nand Singh's 79th martyrdom anniversary in Baramulla, Jammu and Kashmir."
  },
  {
-  "q": "Which aircraft from the Indian Air Force's heritage flight was scheduled to perform in Hyderabad?",
+  "q": "How many new officers were officially welcomed into the Indian Army after the passing out parade at IMA Dehradun?",
   "options": [
-   "Su-30 MKI",
-   "Tejas",
-   "MiG-21",
-   "Mirage 2000"
+   "425",
+   "512",
+   "576",
+   "620"
   ],
   "answer": 2,
-  "why": "A vintage MiG-21 from the Indian Air Force heritage flight was scheduled for an appearance in Hyderabad."
+  "why": "A total of 576 Gentlemen Cadets were commissioned as officers during the passing out parade at IMA Dehradun."
+ },
+ {
+  "q": "According to the Chief of the Naval Staff, how will countries assisting Chinese military forces during a conflict be treated by India?",
+  "options": [
+   "As neutral parties",
+   "As hostile",
+   "As strategic observers",
+   "As diplomatic mediators"
+  ],
+  "answer": 1,
+  "why": "The Navy chief stated that any nation aiding Chinese forces in a conflict will be treated as hostile."
+ },
+ {
+  "q": "An Indian Army soldier's solo saxophone performance recently went viral during which annual festival in Nagaland?",
+  "options": [
+   "Hornbill Festival",
+   "Moatsu Festival",
+   "Sekrenyi Festival",
+   "Aoleng Festival"
+  ],
+  "answer": 0,
+  "why": "The viral saxophone performance by the soldier took place during Nagaland's Hornbill Festival."
  }
 ]
