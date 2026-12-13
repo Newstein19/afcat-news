@@ -1,112 +1,112 @@
 [
  {
-  "q": "What is the name of the new headquarters building of the Indian Army that replaces the historic South Block?",
+  "q": "Which private sector consortium has won the development project for India's Advanced Medium Combat Aircraft (AMCA)?",
   "options": [
-   "Sena Bhawan",
-   "Shaurya Bhawan",
-   "Vijay Bhawan",
-   "Raksha Bhawan"
+   "Tata Advanced Systems",
+   "Bharat Forge",
+   "Larsen & Toubro",
+   "Mahindra Defence"
   ],
   "answer": 1,
-  "why": "The Indian Army shifted its headquarters to a new facility named Shaurya Bhawan."
+  "why": "A Bharat Forge-led consortium won the project for the indigenous AMCA aircraft."
  },
  {
-  "q": "Which seventh and final Project 17A frigate was recently received by the Indian Navy?",
+  "q": "Along with HAL and BEL, which Indian defence public sector undertaking is ranked among the world's top 100 arms producers?",
   "options": [
-   "INS Nilgiri",
-   "INS Himgiri",
-   "INS Vindhyagiri",
-   "INS Taragiri"
-  ],
-  "answer": 2,
-  "why": "Vindhyagiri is the seventh and final stealth frigate under Project 17A for the Indian Navy."
- },
- {
-  "q": "In which city did the Indian Army organize a Vijay Diwas bike rally to commemorate the 1971 Victory?",
-  "options": [
-   "Kolkata",
-   "New Delhi",
-   "Pune",
-   "Lucknow"
+   "Mazagon Dock Shipbuilders",
+   "Bharat Dynamics Limited",
+   "Garden Reach Shipbuilders",
+   "Mishra Dhatu Nigam"
   ],
   "answer": 0,
-  "why": "The Indian Army conducted a commemorative motorcycle rally in Kolkata to mark the 1971 victory anniversary."
+  "why": "HAL, BEL, and Mazagon Dock are featured among the world's top 100 arms producers."
  },
  {
-  "q": "Where did the 5th India-Tanzania Joint Defence Cooperation Committee Meeting conclude?",
+  "q": "Which public sector enterprise secured a ₹525 crore order from the Indian Navy for communication network maintenance?",
   "options": [
-   "New Delhi",
-   "Jaipur",
-   "Dar es Salaam",
-   "Zanzibar"
+   "BSNL",
+   "RailTel",
+   "ITI Limited",
+   "MTNL"
   ],
   "answer": 1,
-  "why": "The 5th India-Tanzania Joint Defence Cooperation Committee Meeting was held in Jaipur."
+  "why": "RailTel bagged the ₹525 crore network maintenance contract from the Indian Navy."
  },
  {
-  "q": "Where in Northeast India was the region's first astro-tourism observatory established?",
+  "q": "Jemadar Nand Singh, honoured by the Indian Army on his 79th martyrdom anniversary, was a recipient of which two gallantry awards?",
   "options": [
-   "Sikkim",
-   "Meghalaya",
-   "Assam",
-   "Arunachal Pradesh"
-  ],
-  "answer": 3,
-  "why": "Northeast India's first astro-tourism observatory was launched in Arunachal Pradesh."
- },
- {
-  "q": "According to the Defence Secretary, India has emerged as the third-largest arms exporter to which region?",
-  "options": [
-   "Africa",
-   "Europe",
-   "Southeast Asia",
-   "Middle East"
+   "Param Vir Chakra and Kirti Chakra",
+   "Victoria Cross and Maha Vir Chakra",
+   "Ashoka Chakra and Vir Chakra",
+   "Sena Medal and Shaurya Chakra"
   ],
   "answer": 1,
-  "why": "The Defence Secretary stated that India has emerged as the third-largest arms exporter to Europe."
+  "why": "Jemadar Nand Singh was decorated with both the Victoria Cross and the Maha Vir Chakra."
  },
  {
-  "q": "Which country recently urged India to initiate formal discussions on the Ganga Water Treaty?",
+  "q": "Which vessel was recently commissioned as the second indigenous ship of its class into the Indian Navy?",
   "options": [
-   "Nepal",
-   "Bhutan",
-   "Bangladesh",
-   "Myanmar"
+   "Anti-Submarine Warfare Corvette",
+   "Diving Support Craft",
+   "Fast Attack Craft",
+   "Ocean Surveillance Ship"
+  ],
+  "answer": 1,
+  "why": "The second indigenous Diving Support Craft was inducted into the Indian Navy."
+ },
+ {
+  "q": "What is the estimated financial outlay for the proposed Sagarmala 2.0 programme?",
+  "options": [
+   "₹5,000 crore",
+   "₹7,500 crore",
+   "₹9,000 crore",
+   "₹12,000 crore"
   ],
   "answer": 2,
-  "why": "Bangladesh's Water Resources Ministry called on India to commence formal negotiations on the Ganga Water Treaty."
+  "why": "Sagarmala 2.0 is planned to be launched with an outlay of about ₹9,000 crore."
  },
  {
-  "q": "Which state is completing land acquisition for establishing ₹500-crore critical mineral parks?",
+  "q": "In which country is the world's largest sports stadium scheduled to open in July 2027?",
   "options": [
-   "Andhra Pradesh",
-   "Rajasthan",
-   "Gujarat",
-   "Jharkhand"
+   "Saudi Arabia",
+   "Qatar",
+   "Vietnam",
+   "Indonesia"
+  ],
+  "answer": 2,
+  "why": "The world's largest stadium is scheduled to open in Vietnam in July 2027."
+ },
+ {
+  "q": "The Indian Council of Medical Research (ICMR) has developed an indigenous test kit for which infection?",
+  "options": [
+   "HIV-2",
+   "Hepatitis B",
+   "Nipah Virus",
+   "Zika Virus"
   ],
   "answer": 0,
-  "why": "Andhra Pradesh is nearing completion of land acquisition for ₹500-crore critical mineral parks."
+  "why": "ICMR developed an indigenous testing kit specifically to combat HIV-2 infection."
  },
  {
-  "q": "Which two teams qualified for the final of the Syed Mushtaq Ali Trophy domestic T20 tournament?",
+  "q": "Which country unveiled the Z-20F military aircraft to bolster its submarine-hunting capabilities?",
   "options": [
-   "Mumbai and Delhi",
-   "Karnataka and Tamil Nadu",
-   "Andhra and Baroda",
-   "Punjab and Saurashtra"
-  ],
-  "answer": 2,
-  "why": "Andhra and Baroda qualified for the final of the domestic Syed Mushtaq Ali Trophy."
- },
- {
-  "q": "At which location did the Indian Navy conduct its Operational Demonstration?",
-  "options": [
-   "Visakhapatnam",
-   "Ernakulam wharf",
-   "Chennai port",
-   "Karwar base"
+   "Russia",
+   "China",
+   "Japan",
+   "South Korea"
   ],
   "answer": 1,
-  "why": "The Indian Navy conducted an operational demonstration at the Ernakulam wharf in Kochi, Kerala."
+  "why": "China unveiled the Z-20F aircraft to enhance submarine hunting and fleet protection."
+ },
+ {
+  "q": "The Bengaluru Metropolitan Transport Corporation awarded a contract for 1,650 electric buses under which central scheme?",
+  "options": [
+   "FAME-II Scheme",
+   "PM e-Drive scheme",
+   "Smart Cities Mission",
+   "Atal Mission for Urban Rejuvenation"
+  ],
+  "answer": 1,
+  "why": "BMTC placed the contract for 1,650 electric buses under the PM e-Drive scheme."
  }
 ]

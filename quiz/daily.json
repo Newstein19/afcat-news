@@ -1,57 +1,57 @@
 [
  {
-  "q": "Where was the Combined Graduation Parade (CGP) of the Indian Air Force held?",
+  "q": "In which city did the Indian Army organize the 'Honour Run' to connect citizens with soldiers' lives?",
   "options": [
-   "Air Force Academy (AFA), Dundigal",
-   "Indian Military Academy (IMA), Dehradun",
-   "National Defence Academy (NDA), Pune",
-   "Air Force Technical College, Bengaluru"
+   "Jaipur",
+   "Lucknow",
+   "Pune",
+   "Dehradun"
   ],
   "answer": 0,
-  "why": "The Combined Graduation Parade took place at the Air Force Academy in Dundigal, Hyderabad."
+  "why": "The Indian Army organized the 'Honour Run' marathon event in Jaipur, Rajasthan."
  },
  {
-  "q": "The Indian Army observed the 79th martyrdom anniversary of Victoria Cross and Maha Vir Chakra recipient Jemadar Nand Singh in which district?",
+  "q": "A remote-controlled robotic lifebuoy was recently deployed to prevent drowning at RK Beach in which city?",
   "options": [
-   "Kupwara",
-   "Baramulla",
-   "Poonch",
-   "Rajouri"
+   "Kochi",
+   "Visakhapatnam",
+   "Chennai",
+   "Puri"
   ],
   "answer": 1,
-  "why": "The Indian Army commemorated Jemadar Nand Singh's 79th martyrdom anniversary in Baramulla, Jammu and Kashmir."
+  "why": "The robotic lifebuoy was launched at RK Beach in Visakhapatnam to rescue drowning individuals."
  },
  {
-  "q": "How many new officers were officially welcomed into the Indian Army after the passing out parade at IMA Dehradun?",
+  "q": "Scientists recently discovered an ancient turtle fossil dating to before the Indian plate collided with Asia in which state?",
   "options": [
-   "425",
-   "512",
-   "576",
-   "620"
+   "Kerala",
+   "Odisha",
+   "Karnataka",
+   "Madhya Pradesh"
   ],
   "answer": 2,
-  "why": "A total of 576 Gentlemen Cadets were commissioned as officers during the passing out parade at IMA Dehradun."
+  "why": "Scientists identified the prehistoric turtle fossil in Karnataka."
  },
  {
-  "q": "According to the Chief of the Naval Staff, how will countries assisting Chinese military forces during a conflict be treated by India?",
+  "q": "The annual 48-day rejuvenation camp for temple elephants is held at Thekkampatti in which state?",
   "options": [
-   "As neutral parties",
-   "As hostile",
-   "As strategic observers",
-   "As diplomatic mediators"
-  ],
-  "answer": 1,
-  "why": "The Navy chief stated that any nation aiding Chinese forces in a conflict will be treated as hostile."
- },
- {
-  "q": "An Indian Army soldier's solo saxophone performance recently went viral during which annual festival in Nagaland?",
-  "options": [
-   "Hornbill Festival",
-   "Moatsu Festival",
-   "Sekrenyi Festival",
-   "Aoleng Festival"
+   "Tamil Nadu",
+   "Kerala",
+   "Karnataka",
+   "Andhra Pradesh"
   ],
   "answer": 0,
-  "why": "The viral saxophone performance by the soldier took place during Nagaland's Hornbill Festival."
+  "why": "The annual 48-day elephant rejuvenation camp takes place at Thekkampatti, Tamil Nadu."
+ },
+ {
+  "q": "India recently agreed to establish a joint task force on transnational organized crime with which country?",
+  "options": [
+   "Australia",
+   "Canada",
+   "Germany",
+   "Israel"
+  ],
+  "answer": 1,
+  "why": "India and Canada announced a joint task force on transnational crime as part of 21 bilateral outcomes."
  }
 ]
