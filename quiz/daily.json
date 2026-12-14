@@ -1,57 +1,57 @@
 [
  {
-  "q": "In which city did the Indian Army organize the 'Honour Run' to connect citizens with soldiers' lives?",
+  "q": "Which Indian rifle has achieved 100% indigenisation according to recent reports?",
   "options": [
-   "Jaipur",
-   "Lucknow",
-   "Pune",
-   "Dehradun"
-  ],
-  "answer": 0,
-  "why": "The Indian Army organized the 'Honour Run' marathon event in Jaipur, Rajasthan."
- },
- {
-  "q": "A remote-controlled robotic lifebuoy was recently deployed to prevent drowning at RK Beach in which city?",
-  "options": [
-   "Kochi",
-   "Visakhapatnam",
-   "Chennai",
-   "Puri"
+   "INSAS",
+   "AK-203",
+   "Sig Sauer",
+   "DRDO-X"
   ],
   "answer": 1,
-  "why": "The robotic lifebuoy was launched at RK Beach in Visakhapatnam to rescue drowning individuals."
+  "why": "India has successfully achieved 100% indigenisation of the AK-203 rifle."
  },
  {
-  "q": "Scientists recently discovered an ancient turtle fossil dating to before the Indian plate collided with Asia in which state?",
+  "q": "The Indian Navy Chief recently held talks with Admiral Saito to strengthen maritime cooperation. Admiral Saito belongs to which country?",
   "options": [
-   "Kerala",
-   "Odisha",
-   "Karnataka",
-   "Madhya Pradesh"
+   "USA",
+   "France",
+   "Japan",
+   "Australia"
   ],
   "answer": 2,
-  "why": "Scientists identified the prehistoric turtle fossil in Karnataka."
+  "why": "The Navy chief met with Japan's Admiral Saito to bolster maritime cooperation."
  },
  {
-  "q": "The annual 48-day rejuvenation camp for temple elephants is held at Thekkampatti in which state?",
+  "q": "What is the primary focus of the Indian Army regarding 'Tank Defences' in the modern era?",
   "options": [
-   "Tamil Nadu",
-   "Kerala",
-   "Karnataka",
-   "Andhra Pradesh"
+   "Increasing tank weight",
+   "Improving camouflage",
+   "Upgrading defenses against drone threats",
+   "Reducing speed for stability"
+  ],
+  "answer": 2,
+  "why": "The Indian Army is prioritizing the adaptation of tank defenses against the rising threat of drones."
+ },
+ {
+  "q": "In November 2026, India's trade deficit experienced a significant rise. By how much did it increase?",
+  "options": [
+   "100%",
+   "225%",
+   "335%",
+   "450%"
+  ],
+  "answer": 2,
+  "why": "India’s trade deficit jumped 335% to $33.5 billion in November 2026."
+ },
+ {
+  "q": "Which aircraft was recently overhauled and handed over to the Indian Air Force?",
+  "options": [
+   "AN-32",
+   "Tejas",
+   "Rafale",
+   "Sukhoi-30MKI"
   ],
   "answer": 0,
-  "why": "The annual 48-day elephant rejuvenation camp takes place at Thekkampatti, Tamil Nadu."
- },
- {
-  "q": "India recently agreed to establish a joint task force on transnational organized crime with which country?",
-  "options": [
-   "Australia",
-   "Canada",
-   "Germany",
-   "Israel"
-  ],
-  "answer": 1,
-  "why": "India and Canada announced a joint task force on transnational crime as part of 21 bilateral outcomes."
+  "why": "MKU handed over an overhauled AN-32 aircraft to the Indian Air Force."
  }
 ]
