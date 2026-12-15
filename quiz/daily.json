@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian rifle has achieved 100% indigenisation according to recent reports?",
+  "q": "Which sports league recently revamped its ownership structure to give franchises a 60% stake?",
   "options": [
-   "INSAS",
-   "AK-203",
-   "Sig Sauer",
-   "DRDO-X"
+   "Indian Premier League",
+   "Hockey India League",
+   "Pro Kabaddi League",
+   "Premier Badminton League"
   ],
   "answer": 1,
-  "why": "India has successfully achieved 100% indigenisation of the AK-203 rifle."
+  "why": "The Hockey India League revamped its ownership structure giving franchises a 60% stake."
  },
  {
-  "q": "The Indian Navy Chief recently held talks with Admiral Saito to strengthen maritime cooperation. Admiral Saito belongs to which country?",
+  "q": "Which Indian armed force partnered with Ultraviolette to complete a 50,000-km electric motorcycle expedition?",
   "options": [
-   "USA",
-   "France",
-   "Japan",
-   "Australia"
-  ],
-  "answer": 2,
-  "why": "The Navy chief met with Japan's Admiral Saito to bolster maritime cooperation."
- },
- {
-  "q": "What is the primary focus of the Indian Army regarding 'Tank Defences' in the modern era?",
-  "options": [
-   "Increasing tank weight",
-   "Improving camouflage",
-   "Upgrading defenses against drone threats",
-   "Reducing speed for stability"
-  ],
-  "answer": 2,
-  "why": "The Indian Army is prioritizing the adaptation of tank defenses against the rising threat of drones."
- },
- {
-  "q": "In November 2026, India's trade deficit experienced a significant rise. By how much did it increase?",
-  "options": [
-   "100%",
-   "225%",
-   "335%",
-   "450%"
-  ],
-  "answer": 2,
-  "why": "India’s trade deficit jumped 335% to $33.5 billion in November 2026."
- },
- {
-  "q": "Which aircraft was recently overhauled and handed over to the Indian Air Force?",
-  "options": [
-   "AN-32",
-   "Tejas",
-   "Rafale",
-   "Sukhoi-30MKI"
+   "Indian Army",
+   "Indian Navy",
+   "Indian Air Force",
+   "Indian Coast Guard"
   ],
   "answer": 0,
-  "why": "MKU handed over an overhauled AN-32 aircraft to the Indian Air Force."
+  "why": "Ultraviolette and the Indian Army successfully completed a 50,000-km electric motorcycle expedition."
+ },
+ {
+  "q": "What was the retail inflation rate in India that hit a 25-month high in November 2026?",
+  "options": [
+   "5.2%",
+   "5.8%",
+   "6.2%",
+   "7.0%"
+  ],
+  "answer": 2,
+  "why": "India's retail inflation reached a 25-month high of 6.2% in November 2026."
+ },
+ {
+  "q": "Which transport aircraft was recently overhauled and handed over to the Indian Air Force in Kanpur?",
+  "options": [
+   "C-130J Super Hercules",
+   "AN-32",
+   "IL-76",
+   "Dornier Do-228"
+  ],
+  "answer": 1,
+  "why": "An overhauled AN-32 transport aircraft was handed over to the Indian Air Force in Kanpur."
+ },
+ {
+  "q": "Which two major sports are notably missing from the initial IOC list for the 2032 Brisbane Olympics?",
+  "options": [
+   "Football and Basketball",
+   "Hockey and Cricket",
+   "Tennis and Golf",
+   "Badminton and Athletics"
+  ],
+  "answer": 1,
+  "why": "Hockey and cricket are missing from the initial IOC list for the 2032 Brisbane Olympics."
  }
 ]
