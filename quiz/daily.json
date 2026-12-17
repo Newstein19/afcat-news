@@ -1,57 +1,57 @@
 [
  {
-  "q": "Who became the most expensive uncapped player in IPL history during the 2027 auction, bought by LSG for ₹19.75 crore?",
+  "q": "What is the name of India's first sovereign military AI model built for the Army?",
   "options": [
-   "Matheesha Pathirana",
-   "Siddharth Joon",
-   "Devajit Saikia",
-   "Rajesh Agrawal"
+   "KAVACH",
+   "PRATHAM",
+   "VIJAY",
+   "VARUNA"
   ],
   "answer": 1,
-  "why": "Siddharth Joon was bought by LSG for a record ₹19.75 crore making him the costliest uncapped player."
+  "why": "India developed its first sovereign military AI model named PRATHAM for the Army."
  },
  {
-  "q": "Which international organization's revival was discussed by representatives from the Maldives and Bangladesh?",
+  "q": "Which Indian state's Deputy Chief Minister recently visited the RSS founder memorials?",
   "options": [
-   "SAARC",
-   "ASEAN",
-   "BIMSTEC",
-   "BRICS"
-  ],
-  "answer": 0,
-  "why": "Maldives and Bangladesh held discussions on revitalising the SAARC grouping."
- },
- {
-  "q": "What is the name of the Diving Support Craft (DSC) project vessel recently delivered to the Indian Navy?",
-  "options": [
-   "DSC A20",
-   "DSC A21",
-   "DSC A22 (Yard 327)",
-   "DSC A25"
+   "Uttar Pradesh",
+   "Gujarat",
+   "Maharashtra",
+   "Madhya Pradesh"
   ],
   "answer": 2,
-  "why": "The Indian Navy took delivery of the Diving Support Craft vessel named DSC A22 (Yard 327)."
+  "why": "Maharashtra Deputy Chief Minister Eknath Shinde visited the RSS founder memorials."
  },
  {
-  "q": "In which country did the consumption of anthrax-infected hippo meat tragically kill 5 people?",
+  "q": "Which company's signing topped the IPL 2027 auction records by Mumbai Indians?",
   "options": [
-   "India",
-   "Kenya",
-   "Maldives",
-   "Bangladesh"
+   "Matheesha Pathirana",
+   "Rashid Khan",
+   "Trent Boult",
+   "Nicholas Pooran"
   ],
-  "answer": 1,
-  "why": "Anthrax-infected hippo meat killed 5 people and hospitalized 23 others in Kenya."
+  "answer": 0,
+  "why": "Matheesha Pathirana’s signing by Mumbai Indians topped the IPL 2027 auction records."
  },
  {
-  "q": "According to the Supreme Court ruling, professionals providing consensual healthcare to which group must not face coercive action?",
+  "q": "What is the name of the FDA-approved blood test designed to detect multiple types of cancer early?",
   "options": [
-   "Senior citizens",
-   "Transgenders",
-   "Orphans",
-   "Farmers"
+   "OncoTest",
+   "Galleri",
+   "CancDetect",
+   "BioScreen"
   ],
   "answer": 1,
-  "why": "The Supreme Court ruled that professionals providing consensual healthcare to transgenders must not face coercive action."
+  "why": "Galleri is an FDA-approved blood test designed to detect multiple types of cancer."
+ },
+ {
+  "q": "The Indian Navy recently received its second Diving Support Craft from which company to boost underwater capabilities?",
+  "options": [
+   "Mazagon Dock Shipbuilders",
+   "Cochin Shipyard",
+   "Titagarh Rail Systems",
+   "Garden Reach Shipbuilders"
+  ],
+  "answer": 2,
+  "why": "The Indian Navy received its second Diving Support Craft from Titagarh Rail Systems."
  }
 ]
