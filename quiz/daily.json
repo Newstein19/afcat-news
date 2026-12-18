@@ -1,57 +1,57 @@
 [
  {
-  "q": "What is the name of India's first sovereign military AI model built for the Army?",
+  "q": "Which two new indigenous vessels were inducted by the Indian Navy in Visakhapatnam?",
   "options": [
-   "KAVACH",
-   "PRATHAM",
-   "VIJAY",
-   "VARUNA"
+   "INS Vikrant and INS Kolkata",
+   "INS Amini and DSC A22",
+   "INS Arihant and INS Shivalik",
+   "INS Vagir and INS Kalvari"
   ],
   "answer": 1,
-  "why": "India developed its first sovereign military AI model named PRATHAM for the Army."
+  "why": "The Indian Navy formally inducted INS Amini and Diving Support Craft DSC A22 in Visakhapatnam."
  },
  {
-  "q": "Which Indian state's Deputy Chief Minister recently visited the RSS founder memorials?",
+  "q": "Which streaming platform secured the U.S. broadcast rights for the 2030 and 2034 FIFA Men's World Cups?",
   "options": [
-   "Uttar Pradesh",
-   "Gujarat",
-   "Maharashtra",
-   "Madhya Pradesh"
+   "Amazon Prime Video",
+   "Netflix",
+   "Disney+",
+   "Apple TV+"
+  ],
+  "answer": 1,
+  "why": "FIFA announced that Netflix won the exclusive U.S. broadcast rights for the 2030 and 2034 men's World Cups."
+ },
+ {
+  "q": "The Indian Navy signed a Memorandum of Arrangement for Mutual Submarine Rescue Support and Cooperation with the navy of which country?",
+  "options": [
+   "United Kingdom",
+   "France",
+   "United States",
+   "Russia"
   ],
   "answer": 2,
-  "why": "Maharashtra Deputy Chief Minister Eknath Shinde visited the RSS founder memorials."
+  "why": "The Indian Navy and the United States Navy signed a Memorandum of Arrangement on submarine rescue operations."
  },
  {
-  "q": "Which company's signing topped the IPL 2027 auction records by Mumbai Indians?",
+  "q": "Prime Minister Narendra Modi recently announced a landmark Free Trade Agreement (FTA) between India and which major economic bloc?",
   "options": [
-   "Matheesha Pathirana",
-   "Rashid Khan",
-   "Trent Boult",
-   "Nicholas Pooran"
+   "Association of Southeast Asian Nations (ASEAN)",
+   "European Union (EU)",
+   "Gulf Cooperation Council (GCC)",
+   "BRICS"
+  ],
+  "answer": 1,
+  "why": "PM Narendra Modi hailed the signing of a historic Free Trade Agreement between India and the European Union."
+ },
+ {
+  "q": "The Doral Declaration, which was released without total consensus, came out of a summit held in which city?",
+  "options": [
+   "Miami",
+   "Geneva",
+   "Paris",
+   "New York"
   ],
   "answer": 0,
-  "why": "Matheesha Pathirana’s signing by Mumbai Indians topped the IPL 2027 auction records."
- },
- {
-  "q": "What is the name of the FDA-approved blood test designed to detect multiple types of cancer early?",
-  "options": [
-   "OncoTest",
-   "Galleri",
-   "CancDetect",
-   "BioScreen"
-  ],
-  "answer": 1,
-  "why": "Galleri is an FDA-approved blood test designed to detect multiple types of cancer."
- },
- {
-  "q": "The Indian Navy recently received its second Diving Support Craft from which company to boost underwater capabilities?",
-  "options": [
-   "Mazagon Dock Shipbuilders",
-   "Cochin Shipyard",
-   "Titagarh Rail Systems",
-   "Garden Reach Shipbuilders"
-  ],
-  "answer": 2,
-  "why": "The Indian Navy received its second Diving Support Craft from Titagarh Rail Systems."
+  "why": "The G20 summit held in Miami released the Doral Declaration without total consensus."
  }
 ]
