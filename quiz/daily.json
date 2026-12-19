@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which two new indigenous vessels were inducted by the Indian Navy in Visakhapatnam?",
+  "q": "Which city has been chosen by India to host the upcoming Canada Davis Cup tie?",
   "options": [
-   "INS Vikrant and INS Kolkata",
-   "INS Amini and DSC A22",
-   "INS Arihant and INS Shivalik",
-   "INS Vagir and INS Kalvari"
+   "New Delhi",
+   "Bengaluru",
+   "Mumbai",
+   "Pune"
   ],
   "answer": 1,
-  "why": "The Indian Navy formally inducted INS Amini and Diving Support Craft DSC A22 in Visakhapatnam."
+  "why": "India selected Bengaluru as the venue to host the Canada Davis Cup tie."
  },
  {
-  "q": "Which streaming platform secured the U.S. broadcast rights for the 2030 and 2034 FIFA Men's World Cups?",
+  "q": "The Indian Navy recently conducted a joint operation with which country's Coast Guard to seize a record amount of drugs worth ₹540 crore?",
   "options": [
-   "Amazon Prime Video",
-   "Netflix",
-   "Disney+",
-   "Apple TV+"
+   "Maldives Coast Guard",
+   "Mauritius Coast Guard",
+   "Sri Lanka Coast Guard",
+   "Seychelles Coast Guard"
   ],
   "answer": 1,
-  "why": "FIFA announced that Netflix won the exclusive U.S. broadcast rights for the 2030 and 2034 men's World Cups."
+  "why": "The Indian Navy and Mauritius Coast Guard conducted a joint operation seizing massive amounts of drugs."
  },
  {
-  "q": "The Indian Navy signed a Memorandum of Arrangement for Mutual Submarine Rescue Support and Cooperation with the navy of which country?",
+  "q": "In which Indian state did a tragic mine explosion recently take place, resulting in rescue operations for trapped workers?",
   "options": [
-   "United Kingdom",
-   "France",
-   "United States",
-   "Russia"
+   "Jharkhand",
+   "Odisha",
+   "West Bengal",
+   "Chhattisgarh"
   ],
   "answer": 2,
-  "why": "The Indian Navy and the United States Navy signed a Memorandum of Arrangement on submarine rescue operations."
+  "why": "A mine explosion occurred in West Bengal where rescue teams recovered bodies."
  },
  {
-  "q": "Prime Minister Narendra Modi recently announced a landmark Free Trade Agreement (FTA) between India and which major economic bloc?",
+  "q": "The Indian government is planning to introduce a Bill to raise the Foreign Direct Investment (FDI) limit in which sector?",
   "options": [
-   "Association of Southeast Asian Nations (ASEAN)",
-   "European Union (EU)",
-   "Gulf Cooperation Council (GCC)",
-   "BRICS"
-  ],
-  "answer": 1,
-  "why": "PM Narendra Modi hailed the signing of a historic Free Trade Agreement between India and the European Union."
- },
- {
-  "q": "The Doral Declaration, which was released without total consensus, came out of a summit held in which city?",
-  "options": [
-   "Miami",
-   "Geneva",
-   "Paris",
-   "New York"
+   "Public sector banks",
+   "Defence manufacturing",
+   "Insurance sector",
+   "Telecom companies"
   ],
   "answer": 0,
-  "why": "The G20 summit held in Miami released the Doral Declaration without total consensus."
+  "why": "The government plans to introduce a Bill to raise the FDI limit in public sector banks."
+ },
+ {
+  "q": "Laurent Fressinet, who recently commented on chess player Gukesh, is a Grandmaster from which country?",
+  "options": [
+   "Russia",
+   "France",
+   "Norway",
+   "USA"
+  ],
+  "answer": 1,
+  "why": "Laurent Fressinet is a French Grandmaster and long-time second of Magnus Carlsen."
  }
 ]
