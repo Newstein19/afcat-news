@@ -1,112 +1,112 @@
 [
  {
-  "q": "Which private sector consortium has won the development project for India's Advanced Medium Combat Aircraft (AMCA)?",
+  "q": "What is the name of the sovereign AI model launched by the Indian Army trained specifically on military data to work without the internet?",
   "options": [
-   "Tata Advanced Systems",
-   "Bharat Forge",
-   "Larsen & Toubro",
-   "Mahindra Defence"
+   "KAVACH",
+   "PRATHAM",
+   "VIJAY",
+   "TEJAS"
   ],
   "answer": 1,
-  "why": "A Bharat Forge-led consortium won the project for the indigenous AMCA aircraft."
+  "why": "The Indian Army launched its own sovereign AI model named PRATHAM."
  },
  {
-  "q": "Along with HAL and BEL, which Indian defence public sector undertaking is ranked among the world's top 100 arms producers?",
+  "q": "Which two naval forces conducted a joint operation to seize a record 360 kg of crystal meth from a boat?",
   "options": [
-   "Mazagon Dock Shipbuilders",
-   "Bharat Dynamics Limited",
-   "Garden Reach Shipbuilders",
-   "Mishra Dhatu Nigam"
-  ],
-  "answer": 0,
-  "why": "HAL, BEL, and Mazagon Dock are featured among the world's top 100 arms producers."
- },
- {
-  "q": "Which public sector enterprise secured a ₹525 crore order from the Indian Navy for communication network maintenance?",
-  "options": [
-   "BSNL",
-   "RailTel",
-   "ITI Limited",
-   "MTNL"
-  ],
-  "answer": 1,
-  "why": "RailTel bagged the ₹525 crore network maintenance contract from the Indian Navy."
- },
- {
-  "q": "Jemadar Nand Singh, honoured by the Indian Army on his 79th martyrdom anniversary, was a recipient of which two gallantry awards?",
-  "options": [
-   "Param Vir Chakra and Kirti Chakra",
-   "Victoria Cross and Maha Vir Chakra",
-   "Ashoka Chakra and Vir Chakra",
-   "Sena Medal and Shaurya Chakra"
-  ],
-  "answer": 1,
-  "why": "Jemadar Nand Singh was decorated with both the Victoria Cross and the Maha Vir Chakra."
- },
- {
-  "q": "Which vessel was recently commissioned as the second indigenous ship of its class into the Indian Navy?",
-  "options": [
-   "Anti-Submarine Warfare Corvette",
-   "Diving Support Craft",
-   "Fast Attack Craft",
-   "Ocean Surveillance Ship"
-  ],
-  "answer": 1,
-  "why": "The second indigenous Diving Support Craft was inducted into the Indian Navy."
- },
- {
-  "q": "What is the estimated financial outlay for the proposed Sagarmala 2.0 programme?",
-  "options": [
-   "₹5,000 crore",
-   "₹7,500 crore",
-   "₹9,000 crore",
-   "₹12,000 crore"
+   "Indian Navy and Royal Navy",
+   "Indian Navy and Sri Lanka Navy",
+   "Indian Navy and Mauritius Coast Guard",
+   "Indian Navy and US Coast Guard"
   ],
   "answer": 2,
-  "why": "Sagarmala 2.0 is planned to be launched with an outlay of about ₹9,000 crore."
+  "why": "The Indian Navy and Mauritius Coast Guard seized a massive drug haul in a joint operation."
  },
  {
-  "q": "In which country is the world's largest sports stadium scheduled to open in July 2027?",
+  "q": "What is the name of the two newly built indigenous naval vessels scheduled for induction by the Indian Navy in Visakhapatnam?",
   "options": [
-   "Saudi Arabia",
-   "Qatar",
-   "Vietnam",
-   "Indonesia"
+   "INS Vikrant and INS Kolkata",
+   "INS Amini and DSC A22",
+   "INS Nilgiri and INS Vagir",
+   "INS Surat and INS Udaygiri"
   ],
-  "answer": 2,
-  "why": "The world's largest stadium is scheduled to open in Vietnam in July 2027."
+  "answer": 1,
+  "why": "The Indian Navy inducted indigenous vessels INS Amini and DSC A22."
  },
  {
-  "q": "The Indian Council of Medical Research (ICMR) has developed an indigenous test kit for which infection?",
+  "q": "By how much did the Reserve Bank of India's (RBI) MPC hike the benchmark repo rate according to its latest minutes?",
   "options": [
-   "HIV-2",
-   "Hepatitis B",
-   "Nipah Virus",
-   "Zika Virus"
+   "25 basis points",
+   "50 basis points",
+   "75 basis points",
+   "100 basis points"
+  ],
+  "answer": 1,
+  "why": "The MPC voted 5-1 to hike the benchmark repo rate by 50 basis points."
+ },
+ {
+  "q": "Who became the most expensive uncapped player in IPL history after being signed by LSG for ₹19.75 crore?",
+  "options": [
+   "Siddharth Joon",
+   "Mitchell Marsh",
+   "Shubman Gill",
+   "Harmanpreet Kaur"
   ],
   "answer": 0,
-  "why": "ICMR developed an indigenous testing kit specifically to combat HIV-2 infection."
+  "why": "Uncapped 20-year-old Siddharth Joon was signed by LSG for ₹19.75 crore."
  },
  {
-  "q": "Which country unveiled the Z-20F military aircraft to bolster its submarine-hunting capabilities?",
+  "q": "Which meteorological phenomenon is posing a major threat to Rabi crops and deepening farm stress in rural areas?",
   "options": [
-   "Russia",
-   "China",
-   "Japan",
-   "South Korea"
+   "La Niña",
+   "El Niño",
+   "Monsoon delay",
+   "Western Disturbances"
   ],
   "answer": 1,
-  "why": "China unveiled the Z-20F aircraft to enhance submarine hunting and fleet protection."
+  "why": "Rabi crops face a major threat from El Niño as farm stress deepens."
  },
  {
-  "q": "The Bengaluru Metropolitan Transport Corporation awarded a contract for 1,650 electric buses under which central scheme?",
+  "q": "What is the name of the assault rifle that India has successfully achieved 100% indigenization of?",
   "options": [
-   "FAME-II Scheme",
-   "PM e-Drive scheme",
-   "Smart Cities Mission",
-   "Atal Mission for Urban Rejuvenation"
+   "INSAS",
+   "AK-203",
+   "FN FAL",
+   "SIG Sauer"
   ],
   "answer": 1,
-  "why": "BMTC placed the contract for 1,650 electric buses under the PM e-Drive scheme."
+  "why": "India has successfully achieved 100% indigenization of the AK-203 rifle."
+ },
+ {
+  "q": "What was India's retail inflation rate in November 2026, hitting a 25-month high?",
+  "options": [
+   "5.2%",
+   "5.8%",
+   "6.2%",
+   "7.0%"
+  ],
+  "answer": 2,
+  "why": "Retail inflation continued rising, hitting a 25-month high of 6.2% in November 2026."
+ },
+ {
+  "q": "Prime Minister Narendra Modi signed a landmark Free Trade Agreement (FTA) with which bloc?",
+  "options": [
+   "ASEAN",
+   "European Union",
+   "SAARC",
+   "BIMSTEC"
+  ],
+  "answer": 1,
+  "why": "PM Modi signed a landmark Free Trade Agreement between India and the European Union."
+ },
+ {
+  "q": "Which company's overhauled transport aircraft was recently handed over to the Indian Air Force?",
+  "options": [
+   "HAL",
+   "MKU",
+   "DRDO",
+   "Boeing"
+  ],
+  "answer": 1,
+  "why": "MKU handed over an overhauled AN-32 aircraft to the Indian Air Force."
  }
 ]

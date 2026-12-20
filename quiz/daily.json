@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which city has been chosen by India to host the upcoming Canada Davis Cup tie?",
+  "q": "Which Indian Navy ship, along with DSC A22, was recently commissioned as an Anti-Submarine Warfare Shallow Water Craft?",
   "options": [
-   "New Delhi",
-   "Bengaluru",
-   "Mumbai",
-   "Pune"
-  ],
-  "answer": 1,
-  "why": "India selected Bengaluru as the venue to host the Canada Davis Cup tie."
- },
- {
-  "q": "The Indian Navy recently conducted a joint operation with which country's Coast Guard to seize a record amount of drugs worth ₹540 crore?",
-  "options": [
-   "Maldives Coast Guard",
-   "Mauritius Coast Guard",
-   "Sri Lanka Coast Guard",
-   "Seychelles Coast Guard"
-  ],
-  "answer": 1,
-  "why": "The Indian Navy and Mauritius Coast Guard conducted a joint operation seizing massive amounts of drugs."
- },
- {
-  "q": "In which Indian state did a tragic mine explosion recently take place, resulting in rescue operations for trapped workers?",
-  "options": [
-   "Jharkhand",
-   "Odisha",
-   "West Bengal",
-   "Chhattisgarh"
-  ],
-  "answer": 2,
-  "why": "A mine explosion occurred in West Bengal where rescue teams recovered bodies."
- },
- {
-  "q": "The Indian government is planning to introduce a Bill to raise the Foreign Direct Investment (FDI) limit in which sector?",
-  "options": [
-   "Public sector banks",
-   "Defence manufacturing",
-   "Insurance sector",
-   "Telecom companies"
+   "INS Amini",
+   "INS Vikrant",
+   "INS Vagir",
+   "INS Mormugao"
   ],
   "answer": 0,
-  "why": "The government plans to introduce a Bill to raise the FDI limit in public sector banks."
+  "why": "The Indian Navy commissioned INS Amini as an ASW shallow water craft."
  },
  {
-  "q": "Laurent Fressinet, who recently commented on chess player Gukesh, is a Grandmaster from which country?",
+  "q": "Which body finalized the safety guidelines regarding minors' access to digital platforms in India?",
   "options": [
-   "Russia",
-   "France",
-   "Norway",
-   "USA"
+   "TRAI",
+   "NCPCR",
+   "SEBI",
+   "CBFC"
   ],
   "answer": 1,
-  "why": "Laurent Fressinet is a French Grandmaster and long-time second of Magnus Carlsen."
+  "why": "NCPCR finalized safety guidelines governing minors' access to digital platforms."
+ },
+ {
+  "q": "Who won the top honors at the Tata Steel World 25K marathon?",
+  "options": [
+   "Eliud Kipchoge and Brigid Kosgei",
+   "Geay and Alemayehu",
+   "Neeraj Chopra and Hima Das",
+   "Loodhi and Dhyani"
+  ],
+  "answer": 1,
+  "why": "Geay and Alemayehu won top honors at the Tata Steel World 25K marathon."
+ },
+ {
+  "q": "By how many basis points did the RBI Monetary Policy Committee hike the repo rate recently?",
+  "options": [
+   "25 bps",
+   "40 bps",
+   "50 bps",
+   "75 bps"
+  ],
+  "answer": 2,
+  "why": "The RBI MPC voted for a 50-bps hike in the benchmark repo rate."
+ },
+ {
+  "q": "Which wildlife species was illegally poached by five individuals recently arrested by police in Ladakh?",
+  "options": [
+   "Snow Leopard",
+   "Himalayan Ibex",
+   "Red Panda",
+   "Tibetan Antelope"
+  ],
+  "answer": 1,
+  "why": "Police in Ladakh arrested five individuals for poaching a Himalayan ibex."
  }
 ]
