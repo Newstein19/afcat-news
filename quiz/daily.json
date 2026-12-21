@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian Navy ship, along with DSC A22, was recently commissioned as an Anti-Submarine Warfare Shallow Water Craft?",
+  "q": "Which Indian Armed Force successfully tested the Gaganyaan Crew Module Recovery Parachute System?",
   "options": [
-   "INS Amini",
-   "INS Vikrant",
-   "INS Vagir",
-   "INS Mormugao"
-  ],
-  "answer": 0,
-  "why": "The Indian Navy commissioned INS Amini as an ASW shallow water craft."
- },
- {
-  "q": "Which body finalized the safety guidelines regarding minors' access to digital platforms in India?",
-  "options": [
-   "TRAI",
-   "NCPCR",
-   "SEBI",
-   "CBFC"
-  ],
-  "answer": 1,
-  "why": "NCPCR finalized safety guidelines governing minors' access to digital platforms."
- },
- {
-  "q": "Who won the top honors at the Tata Steel World 25K marathon?",
-  "options": [
-   "Eliud Kipchoge and Brigid Kosgei",
-   "Geay and Alemayehu",
-   "Neeraj Chopra and Hima Das",
-   "Loodhi and Dhyani"
-  ],
-  "answer": 1,
-  "why": "Geay and Alemayehu won top honors at the Tata Steel World 25K marathon."
- },
- {
-  "q": "By how many basis points did the RBI Monetary Policy Committee hike the repo rate recently?",
-  "options": [
-   "25 bps",
-   "40 bps",
-   "50 bps",
-   "75 bps"
+   "Indian Army",
+   "Indian Navy",
+   "Indian Air Force",
+   "Indian Coast Guard"
   ],
   "answer": 2,
-  "why": "The RBI MPC voted for a 50-bps hike in the benchmark repo rate."
+  "why": "The Indian Air Force successfully tested the Gaganyaan parachute recovery system."
  },
  {
-  "q": "Which wildlife species was illegally poached by five individuals recently arrested by police in Ladakh?",
+  "q": "Which new anti-submarine shallow water craft was recently commissioned by the Indian Navy?",
   "options": [
-   "Snow Leopard",
-   "Himalayan Ibex",
-   "Red Panda",
-   "Tibetan Antelope"
+   "INS Vikrant",
+   "INS Amini",
+   "INS Kalvari",
+   "INS Shivalik"
   ],
   "answer": 1,
-  "why": "Police in Ladakh arrested five individuals for poaching a Himalayan ibex."
+  "why": "The Indian Navy commissioned the ASW Shallow Water Craft INS Amini."
+ },
+ {
+  "q": "The Indian Air Force (IAF) has reportedly informed HAL that it requires how many Tejas Mk2 fighter jets?",
+  "options": [
+   "Over 60 Jets",
+   "Over 100 Jets",
+   "Over 160 Jets",
+   "Over 200 Jets"
+  ],
+  "answer": 2,
+  "why": "The IAF informed HAL that it needs over 160 Tejas Mk2 fighter jets."
+ },
+ {
+  "q": "Which team won their maiden International League T20 (ILT20) crown?",
+  "options": [
+   "Abu Dhabi Knight Riders",
+   "Dubai Capitals",
+   "Gulf Giants",
+   "MI Emirates"
+  ],
+  "answer": 0,
+  "why": "The Abu Dhabi Knight Riders won their maiden ILT20 crown."
+ },
+ {
+  "q": "China recently reported its first cases of which disease to the WHO, marking the first time since 2015?",
+  "options": [
+   "Nipah",
+   "MERS",
+   "Ebola",
+   "Zika"
+  ],
+  "answer": 1,
+  "why": "China reported its first MERS cases since 2015 to the WHO."
  }
 ]
