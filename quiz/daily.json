@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian Armed Force successfully tested the Gaganyaan Crew Module Recovery Parachute System?",
+  "q": "Which new indigenous basic trainer aircraft was formally inducted by the Indian Air Force?",
   "options": [
-   "Indian Army",
-   "Indian Navy",
-   "Indian Air Force",
-   "Indian Coast Guard"
-  ],
-  "answer": 2,
-  "why": "The Indian Air Force successfully tested the Gaganyaan parachute recovery system."
- },
- {
-  "q": "Which new anti-submarine shallow water craft was recently commissioned by the Indian Navy?",
-  "options": [
-   "INS Vikrant",
-   "INS Amini",
-   "INS Kalvari",
-   "INS Shivalik"
+   "HJT-36 Sitara",
+   "HTT-40 Ankur",
+   "LCA Tejas",
+   "HTP-32 Trainer"
   ],
   "answer": 1,
-  "why": "The Indian Navy commissioned the ASW Shallow Water Craft INS Amini."
+  "why": "The Indian Air Force inducted the indigenous HTT-40 basic trainer aircraft named 'Ankur'."
  },
  {
-  "q": "The Indian Air Force (IAF) has reportedly informed HAL that it requires how many Tejas Mk2 fighter jets?",
+  "q": "How many new GST Bills were introduced by the government during the Winter Session of Parliament?",
   "options": [
-   "Over 60 Jets",
-   "Over 100 Jets",
-   "Over 160 Jets",
-   "Over 200 Jets"
-  ],
-  "answer": 2,
-  "why": "The IAF informed HAL that it needs over 160 Tejas Mk2 fighter jets."
- },
- {
-  "q": "Which team won their maiden International League T20 (ILT20) crown?",
-  "options": [
-   "Abu Dhabi Knight Riders",
-   "Dubai Capitals",
-   "Gulf Giants",
-   "MI Emirates"
-  ],
-  "answer": 0,
-  "why": "The Abu Dhabi Knight Riders won their maiden ILT20 crown."
- },
- {
-  "q": "China recently reported its first cases of which disease to the WHO, marking the first time since 2015?",
-  "options": [
-   "Nipah",
-   "MERS",
-   "Ebola",
-   "Zika"
+   "Two",
+   "Three",
+   "Four",
+   "Five"
   ],
   "answer": 1,
-  "why": "China reported its first MERS cases since 2015 to the WHO."
+  "why": "The government introduced three new GST Bills in Parliament's Winter Session for compliance and regulatory reforms."
+ },
+ {
+  "q": "Which state's Madras High Court bench ruled that 'Tamil Thai Vazhthu' must be played first during state university convocations?",
+  "options": [
+   "Kerala",
+   "Karnataka",
+   "Tamil Nadu",
+   "Andhra Pradesh"
+  ],
+  "answer": 2,
+  "why": "Justice N. Anand Venkatesh of the Madras HC ordered that Tamil Thai Vazhthu must be played first at State university convocations in Tamil Nadu."
+ },
+ {
+  "q": "How many projects were recently approved under the ₹37,500-crore coal gasification scheme?",
+  "options": [
+   "Two",
+   "Three",
+   "Four",
+   "Five"
+  ],
+  "answer": 2,
+  "why": "Four projects were officially approved under the ₹37,500-crore coal gasification scheme."
+ },
+ {
+  "q": "Which cricket team did Ben Stokes get appointed as the captain of for IPL 2027?",
+  "options": [
+   "Chennai Super Kings",
+   "Kolkata Knight Riders",
+   "Mumbai Indians",
+   "Royal Challengers Bengaluru"
+  ],
+  "answer": 1,
+  "why": "Ben Stokes was appointed as the captain of Kolkata Knight Riders for IPL 2027."
  }
 ]
