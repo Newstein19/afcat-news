@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which new indigenous basic trainer aircraft was formally inducted by the Indian Air Force?",
+  "q": "Which basic trainer aircraft was recently inducted into the Indian Air Force?",
   "options": [
-   "HJT-36 Sitara",
-   "HTT-40 Ankur",
-   "LCA Tejas",
-   "HTP-32 Trainer"
+   "HTT-40",
+   "Tejas Mk-1A",
+   "C-295",
+   "Kiran Mk-II"
   ],
-  "answer": 1,
-  "why": "The Indian Air Force inducted the indigenous HTT-40 basic trainer aircraft named 'Ankur'."
+  "answer": 0,
+  "why": "The Indian Air Force officially inducted the indigenous HTT-40 basic trainer aircraft."
  },
  {
-  "q": "How many new GST Bills were introduced by the government during the Winter Session of Parliament?",
+  "q": "The Defence Ministry signed a ₹440 crore deal with which company to supply two Shakti Electronic Warfare Systems for the Indian Navy?",
   "options": [
-   "Two",
-   "Three",
-   "Four",
-   "Five"
+   "Hindustan Aeronautics Limited (HAL)",
+   "Bharat Electronics Limited (BEL)",
+   "Bharat Dynamics Limited (BDL)",
+   "Mazagon Dock Shipbuilders"
   ],
   "answer": 1,
-  "why": "The government introduced three new GST Bills in Parliament's Winter Session for compliance and regulatory reforms."
+  "why": "Bharat Electronics Limited (BEL) secured the contract to supply Shakti Electronic Warfare Systems."
  },
  {
-  "q": "Which state's Madras High Court bench ruled that 'Tamil Thai Vazhthu' must be played first during state university convocations?",
+  "q": "Students performed the traditional 'Dhimsa' dance in Anakapalli district. This folk dance belongs to which Indian state?",
   "options": [
-   "Kerala",
+   "Odisha",
+   "Andhra Pradesh",
    "Karnataka",
-   "Tamil Nadu",
-   "Andhra Pradesh"
-  ],
-  "answer": 2,
-  "why": "Justice N. Anand Venkatesh of the Madras HC ordered that Tamil Thai Vazhthu must be played first at State university convocations in Tamil Nadu."
- },
- {
-  "q": "How many projects were recently approved under the ₹37,500-crore coal gasification scheme?",
-  "options": [
-   "Two",
-   "Three",
-   "Four",
-   "Five"
-  ],
-  "answer": 2,
-  "why": "Four projects were officially approved under the ₹37,500-crore coal gasification scheme."
- },
- {
-  "q": "Which cricket team did Ben Stokes get appointed as the captain of for IPL 2027?",
-  "options": [
-   "Chennai Super Kings",
-   "Kolkata Knight Riders",
-   "Mumbai Indians",
-   "Royal Challengers Bengaluru"
+   "Madhya Pradesh"
   ],
   "answer": 1,
-  "why": "Ben Stokes was appointed as the captain of Kolkata Knight Riders for IPL 2027."
+  "why": "Dhimsa is a popular traditional tribal dance originating from Andhra Pradesh."
+ },
+ {
+  "q": "Which Indian women's cricketer scored a century alongside Shafali Verma to complete a 3-0 series sweep against South Africa?",
+  "options": [
+   "Harmanpreet Kaur",
+   "Jemimah Rodrigues",
+   "Smriti Mandhana",
+   "Deepti Sharma"
+  ],
+  "answer": 2,
+  "why": "Smriti Mandhana and Shafali Verma both scored centuries to secure the 3-0 win."
+ },
+ {
+  "q": "LPG refills under which government flagship scheme increased by 6.5% to reach 49.21 crore in FY26?",
+  "options": [
+   "Pradhan Mantri Ujjwala Yojana (PMUY)",
+   "Pradhan Mantri Awas Yojana (PMAY)",
+   "PM-KISAN Scheme",
+   "PM Jan Dhan Yojana (PMJDY)"
+  ],
+  "answer": 0,
+  "why": "PMUY LPG refills recorded a 6.5% growth to reach 49.21 crore units in FY26."
  }
 ]
