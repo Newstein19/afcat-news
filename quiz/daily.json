@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which new basic trainer aircraft was recently inducted by the Indian Air Force at Tambaram?",
+  "q": "What is the name of the indigenous trainer aircraft recently inducted by the Indian Air Force?",
   "options": [
-   "HAL-built HTT-40 Ankur",
-   "Pilatus PC-7 MkII",
-   "HAL Kiran Mk II",
-   "Hindustan Turbo Trainer-34"
+   "HTT-40 'Ankur'",
+   "Tejas Mk-2",
+   "HJT-36 Sitara",
+   "HTP-32 Deepak"
   ],
   "answer": 0,
-  "why": "The Indian Air Force inducted the first indigenous HAL-built HTT-40 'Ankur' trainer aircraft."
+  "why": "The Indian Air Force inducted the indigenous HTT-40 'Ankur' trainer aircraft."
  },
  {
-  "q": "How many households have been covered under the PM Surya Ghar scheme so far?",
+  "q": "Which country has begun supplying underwater robots to the Indian Navy?",
   "options": [
-   "50 lakh",
-   "60 lakh",
-   "75 lakh",
-   "1 crore"
-  ],
-  "answer": 2,
-  "why": "The PM Surya Ghar scheme successfully covers 75 lakh households."
- },
- {
-  "q": "Which state's startup has started delivering indigenous underwater robots to the Indian Navy?",
-  "options": [
-   "Kerala",
-   "Odisha",
-   "Tamil Nadu",
-   "Maharashtra"
+   "France",
+   "Croatia",
+   "Russia",
+   "Germany"
   ],
   "answer": 1,
-  "why": "An Odisha startup began delivering indigenous underwater robots to the Indian Navy."
+  "why": "Croatia started supplying underwater robots to the Indian Navy."
  },
  {
-  "q": "Who assumed charge as the Chief of Staff of the Western Naval Command?",
+  "q": "By how many days has the Centre increased the job guarantee in drought-affected areas of five States?",
   "options": [
-   "Vice Admiral Anil Jaggi",
-   "Admiral R. Hari Kumar",
-   "Vice Admiral Dinesh K Tripathi",
-   "Vice Admiral Sanjay Jasjit Singh"
-  ],
-  "answer": 0,
-  "why": "Vice Admiral Anil Jaggi assumed charge as Chief of Staff of the Western Naval Command."
- },
- {
-  "q": "Which state is implementing a comprehensive newborn screening programme for 7 rare genetic diseases?",
-  "options": [
-   "Karnataka",
-   "Kerala",
-   "Tamil Nadu",
-   "Andhra Pradesh"
+   "125 days",
+   "150 days",
+   "175 days",
+   "200 days"
   ],
   "answer": 2,
-  "why": "Tamil Nadu is implementing a comprehensive newborn screening programme for 7 rare genetic diseases."
+  "why": "The Centre raised the job guarantee to 175 days in drought-hit areas of five States."
+ },
+ {
+  "q": "Which organization's head Sam Altman recently warned that AI has reached a turning point and urged federal oversight?",
+  "options": [
+   "Google DeepMind",
+   "OpenAI",
+   "Microsoft AI",
+   "Anthropic"
+  ],
+  "answer": 1,
+  "why": "OpenAI's Sam Altman warned that AI has reached a turning point."
+ },
+ {
+  "q": "Which Indian armed force airlifted over 200 people stranded in sub-zero cold after snow shut the Srinagar-Leh Road?",
+  "options": [
+   "Indian Army",
+   "Indian Navy",
+   "Indian Air Force",
+   "Border Security Force"
+  ],
+  "answer": 2,
+  "why": "Over 200 stranded people were airlifted by the Indian Air Force after snow shut the Srinagar-Leh Road."
  }
 ]
