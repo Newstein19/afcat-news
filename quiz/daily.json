@@ -1,57 +1,57 @@
 [
  {
-  "q": "What is the name of the indigenous trainer aircraft recently inducted by the Indian Air Force?",
+  "q": "Which Indian state ordered statewide inspections of IVF centres following an illegal egg harvesting racket in Telangana?",
   "options": [
-   "HTT-40 'Ankur'",
-   "Tejas Mk-2",
-   "HJT-36 Sitara",
-   "HTP-32 Deepak"
+   "Maharashtra",
+   "Karnataka",
+   "Kerala",
+   "Andhra Pradesh"
+  ],
+  "answer": 1,
+  "why": "Karnataka ordered inspections of IVF centres due to the Telangana racket."
+ },
+ {
+  "q": "The Indian Navy is set to receive how many newly developed indigenously Shakti Electronic Warfare systems?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "answer": 1,
+  "why": "The Navy is getting two indigenously developed Shakti EW systems."
+ },
+ {
+  "q": "Which state recently drafted the 'Ruthu Taare' policy to focus on the health of midlife women?",
+  "options": [
+   "Karnataka",
+   "Tamil Nadu",
+   "Telangana",
+   "Andhra Pradesh"
   ],
   "answer": 0,
-  "why": "The Indian Air Force inducted the indigenous HTT-40 'Ankur' trainer aircraft."
+  "why": "Karnataka drafted the Ruthu Taare policy for midlife women's health."
  },
  {
-  "q": "Which country has begun supplying underwater robots to the Indian Navy?",
+  "q": "Rescue teams from NDRF and SDRF were deployed after a tragic rat-hole coal mine blast in which state?",
   "options": [
-   "France",
-   "Croatia",
-   "Russia",
-   "Germany"
-  ],
-  "answer": 1,
-  "why": "Croatia started supplying underwater robots to the Indian Navy."
- },
- {
-  "q": "By how many days has the Centre increased the job guarantee in drought-affected areas of five States?",
-  "options": [
-   "125 days",
-   "150 days",
-   "175 days",
-   "200 days"
+   "Jharkhand",
+   "Chhattisgarh",
+   "Meghalaya",
+   "Odisha"
   ],
   "answer": 2,
-  "why": "The Centre raised the job guarantee to 175 days in drought-hit areas of five States."
+  "why": "A coal mine blast occurred in Meghalaya, prompting NDRF and SDRF deployment."
  },
  {
-  "q": "Which organization's head Sam Altman recently warned that AI has reached a turning point and urged federal oversight?",
+  "q": "Which country recently reported a suspected airspace violation by a Russian plane following a missile dispute?",
   "options": [
-   "Google DeepMind",
-   "OpenAI",
-   "Microsoft AI",
-   "Anthropic"
+   "Sweden",
+   "Finland",
+   "Norway",
+   "Poland"
   ],
   "answer": 1,
-  "why": "OpenAI's Sam Altman warned that AI has reached a turning point."
- },
- {
-  "q": "Which Indian armed force airlifted over 200 people stranded in sub-zero cold after snow shut the Srinagar-Leh Road?",
-  "options": [
-   "Indian Army",
-   "Indian Navy",
-   "Indian Air Force",
-   "Border Security Force"
-  ],
-  "answer": 2,
-  "why": "Over 200 stranded people were airlifted by the Indian Air Force after snow shut the Srinagar-Leh Road."
+  "why": "Finland reported the suspected Russian plane violation."
  }
 ]
