@@ -1,112 +1,112 @@
 [
  {
-  "q": "What is the name of the sovereign AI model launched by the Indian Army trained specifically on military data to work without the internet?",
+  "q": "Which Indian financial scheme recently achieved the milestone of covering 75 lakh households with subsidies topping ₹39,522 crore?",
   "options": [
-   "KAVACH",
-   "PRATHAM",
-   "VIJAY",
-   "TEJAS"
+   "PM Ujjwala Yojana",
+   "PM Surya Ghar scheme",
+   "PM Kisan Samman Nidhi",
+   "PM Ayushman Bharat"
   ],
   "answer": 1,
-  "why": "The Indian Army launched its own sovereign AI model named PRATHAM."
+  "why": "The PM Surya Ghar scheme successfully covers 75 lakh households."
  },
  {
-  "q": "Which two naval forces conducted a joint operation to seize a record 360 kg of crystal meth from a boat?",
+  "q": "What is the name of the indigenous basic trainer aircraft recently inducted by the Indian Air Force?",
   "options": [
-   "Indian Navy and Royal Navy",
-   "Indian Navy and Sri Lanka Navy",
-   "Indian Navy and Mauritius Coast Guard",
-   "Indian Navy and US Coast Guard"
+   "Tejas Mk2",
+   "Dhanush",
+   "HTT-40 'Ankur'",
+   "Shakti Trainer"
   ],
   "answer": 2,
-  "why": "The Indian Navy and Mauritius Coast Guard seized a massive drug haul in a joint operation."
+  "why": "The Indian Air Force formally inducted the indigenous HTT-40 'Ankur' basic trainer aircraft."
  },
  {
-  "q": "What is the name of the two newly built indigenous naval vessels scheduled for induction by the Indian Navy in Visakhapatnam?",
+  "q": "Which country recently began supplying underwater robots to the Indian Navy, with manufacturing support from an Odisha startup?",
   "options": [
-   "INS Vikrant and INS Kolkata",
-   "INS Amini and DSC A22",
-   "INS Nilgiri and INS Vagir",
-   "INS Surat and INS Udaygiri"
+   "France",
+   "Israel",
+   "Croatia",
+   "Russia"
   ],
-  "answer": 1,
-  "why": "The Indian Navy inducted indigenous vessels INS Amini and DSC A22."
+  "answer": 2,
+  "why": "Croatia began supplying underwater robots to the Indian Navy."
  },
  {
-  "q": "By how much did the Reserve Bank of India's (RBI) MPC hike the benchmark repo rate according to its latest minutes?",
+  "q": "Who has been named as the captain of the Indian cricket team for the ODI series against Zimbabwe?",
   "options": [
-   "25 basis points",
-   "50 basis points",
-   "75 basis points",
-   "100 basis points"
-  ],
-  "answer": 1,
-  "why": "The MPC voted 5-1 to hike the benchmark repo rate by 50 basis points."
- },
- {
-  "q": "Who became the most expensive uncapped player in IPL history after being signed by LSG for ₹19.75 crore?",
-  "options": [
-   "Siddharth Joon",
-   "Mitchell Marsh",
    "Shubman Gill",
-   "Harmanpreet Kaur"
+   "Shreyas Iyer",
+   "Axar Patel",
+   "Varun Chakaravarthy"
+  ],
+  "answer": 1,
+  "why": "Shreyas Iyer was named captain of the Indian cricket team for the ODI series against Zimbabwe."
+ },
+ {
+  "q": "Which state's High Court recently ruled that the 'Tamil Thai Vazhthu' must be played first during university convocations?",
+  "options": [
+   "Kerala",
+   "Karnataka",
+   "Tamil Nadu",
+   "Andhra Pradesh"
+  ],
+  "answer": 2,
+  "why": "The Madras HC ordered that Tamil Thai Vazhthu must be played first at State university convocations in Tamil Nadu."
+ },
+ {
+  "q": "What is the name of the joint multi-agency combat exercise recently conducted in Kutch by the Indian Army, Air Force, BSF, CISF, and Gujarat Police?",
+  "options": [
+   "Exercise TATRAKSHA XLVI",
+   "Exercise Vayu Prahar",
+   "Exercise Gandiv",
+   "Exercise Sagar Kavach"
   ],
   "answer": 0,
-  "why": "Uncapped 20-year-old Siddharth Joon was signed by LSG for ₹19.75 crore."
+  "why": "Indian security forces conducted the joint multi-agency combat drill 'Exercise TATRAKSHA XLVI'."
  },
  {
-  "q": "Which meteorological phenomenon is posing a major threat to Rabi crops and deepening farm stress in rural areas?",
+  "q": "Which state recently drafted the 'Ruthu Taare' policy aimed at putting midlife women's health on the public radar?",
   "options": [
-   "La Niña",
-   "El Niño",
-   "Monsoon delay",
-   "Western Disturbances"
+   "Kerala",
+   "Karnataka",
+   "Telangana",
+   "Maharashtra"
   ],
   "answer": 1,
-  "why": "Rabi crops face a major threat from El Niño as farm stress deepens."
+  "why": "Karnataka drafted the 'Ruthu Taare' policy focusing on midlife women's health."
  },
  {
-  "q": "What is the name of the assault rifle that India has successfully achieved 100% indigenization of?",
+  "q": "Which country's team won their maiden ILT20 cricket crown by defeating opponents in the tournament?",
   "options": [
-   "INSAS",
-   "AK-203",
-   "FN FAL",
-   "SIG Sauer"
+   "Dubai Capitals",
+   "Abu Dhabi Knight Riders",
+   "Gulf Giants",
+   "MI Emirates"
   ],
   "answer": 1,
-  "why": "India has successfully achieved 100% indigenization of the AK-203 rifle."
+  "why": "The Abu Dhabi Knight Riders won their maiden ILT20 crown."
  },
  {
-  "q": "What was India's retail inflation rate in November 2026, hitting a 25-month high?",
+  "q": "Which state recently announced the implementation of a comprehensive newborn screening programme targeting seven rare genetic diseases?",
   "options": [
-   "5.2%",
-   "5.8%",
-   "6.2%",
-   "7.0%"
+   "Tamil Nadu",
+   "Andhra Pradesh",
+   "Karnataka",
+   "Odisha"
   ],
-  "answer": 2,
-  "why": "Retail inflation continued rising, hitting a 25-month high of 6.2% in November 2026."
+  "answer": 0,
+  "why": "Tamil Nadu is implementing a comprehensive newborn screening programme for 7 rare genetic diseases."
  },
  {
-  "q": "Prime Minister Narendra Modi signed a landmark Free Trade Agreement (FTA) with which bloc?",
+  "q": "The Ministry of Defence recently signed a ₹440 crore contract to procure which electronic warfare systems for the Indian Navy?",
   "options": [
-   "ASEAN",
-   "European Union",
-   "SAARC",
-   "BIMSTEC"
-  ],
-  "answer": 1,
-  "why": "PM Modi signed a landmark Free Trade Agreement between India and the European Union."
- },
- {
-  "q": "Which company's overhauled transport aircraft was recently handed over to the Indian Air Force?",
-  "options": [
-   "HAL",
-   "MKU",
-   "DRDO",
-   "Boeing"
+   "Varuna Lite ESM System",
+   "Shakti electronic warfare systems",
+   "Trishul radar systems",
+   "Nag missile systems"
   ],
   "answer": 1,
-  "why": "MKU handed over an overhauled AN-32 aircraft to the Indian Air Force."
+  "why": "The Ministry of Defence inked a ₹440 crore contract to procure Shakti electronic warfare systems for the Navy."
  }
 ]

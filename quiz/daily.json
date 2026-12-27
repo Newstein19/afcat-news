@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which Indian state ordered statewide inspections of IVF centres following an illegal egg harvesting racket in Telangana?",
+  "q": "Which joint multi-agency combat exercise was recently conducted by the Indian Army, Air Force, BSF, CISF, and Gujarat Police in Kutch?",
   "options": [
-   "Maharashtra",
-   "Karnataka",
-   "Kerala",
-   "Andhra Pradesh"
-  ],
-  "answer": 1,
-  "why": "Karnataka ordered inspections of IVF centres due to the Telangana racket."
- },
- {
-  "q": "The Indian Navy is set to receive how many newly developed indigenously Shakti Electronic Warfare systems?",
-  "options": [
-   "One",
-   "Two",
-   "Three",
-   "Four"
-  ],
-  "answer": 1,
-  "why": "The Navy is getting two indigenously developed Shakti EW systems."
- },
- {
-  "q": "Which state recently drafted the 'Ruthu Taare' policy to focus on the health of midlife women?",
-  "options": [
-   "Karnataka",
-   "Tamil Nadu",
-   "Telangana",
-   "Andhra Pradesh"
+   "Exercise TATRAKSHA XLVI",
+   "Exercise Vayu Prahar",
+   "Exercise Sea Vigil",
+   "Exercise Gandiv Vijay"
   ],
   "answer": 0,
-  "why": "Karnataka drafted the Ruthu Taare policy for midlife women's health."
+  "why": "Exercise TATRAKSHA XLVI was conducted as a major multi-agency combat drill in Kutch."
  },
  {
-  "q": "Rescue teams from NDRF and SDRF were deployed after a tragic rat-hole coal mine blast in which state?",
+  "q": "Bangladesh has initiated discussions to procure which advanced multirole fighter aircraft from China?",
   "options": [
-   "Jharkhand",
-   "Chhattisgarh",
-   "Meghalaya",
-   "Odisha"
+   "J-20 Mighty Dragon",
+   "JF-17 Thunder",
+   "J-10CE",
+   "Su-35 Flanker"
   ],
   "answer": 2,
-  "why": "A coal mine blast occurred in Meghalaya, prompting NDRF and SDRF deployment."
+  "why": "Bangladesh initiated discussions to purchase advanced J-10CE fighter jets from China."
  },
  {
-  "q": "Which country recently reported a suspected airspace violation by a Russian plane following a missile dispute?",
+  "q": "How many next-generation anti-submarine and multirole war corvettes have been ordered by the Indian Navy?",
   "options": [
-   "Sweden",
-   "Finland",
-   "Norway",
-   "Poland"
+   "Four",
+   "Six",
+   "Eight",
+   "Ten"
+  ],
+  "answer": 2,
+  "why": "The Indian Navy placed orders for eight new war corvettes to counter air and submarine threats."
+ },
+ {
+  "q": "Which tech companies received the highest number of H-1B visa approvals for FY 2026 according to a recent report?",
+  "options": [
+   "Microsoft, Apple, and Meta",
+   "Amazon, Google, and Infosys",
+   "IBM, Oracle, and Intel",
+   "Netflix, Tesla, and Adobe"
   ],
   "answer": 1,
-  "why": "Finland reported the suspected Russian plane violation."
+  "why": "Amazon, Google, and Infosys topped the H-1B visa approvals for FY 2026."
+ },
+ {
+  "q": "S.C. Chandrahasan, who recently passed away at the age of 84, was the founder of which organization?",
+  "options": [
+   "OfERR",
+   "Amnesty International South Asia",
+   "Red Cross Sri Lanka",
+   "Tamil Eelam Liberation Front"
+  ],
+  "answer": 0,
+  "why": "S.C. Chandrahasan was a prominent Sri Lankan Tamil activist and the founder of OfERR."
  }
 ]
