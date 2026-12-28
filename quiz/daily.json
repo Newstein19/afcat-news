@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which joint multi-agency combat exercise was recently conducted by the Indian Army, Air Force, BSF, CISF, and Gujarat Police in Kutch?",
+  "q": "Which golfer won the TATA Open by defeating Shubhankar Sharma by a single shot?",
   "options": [
-   "Exercise TATRAKSHA XLVI",
-   "Exercise Vayu Prahar",
-   "Exercise Sea Vigil",
-   "Exercise Gandiv Vijay"
+   "Kaul",
+   "Rashid Khan",
+   "Praggnanandhaa",
+   "Erigaisi"
   ],
   "answer": 0,
-  "why": "Exercise TATRAKSHA XLVI was conducted as a major multi-agency combat drill in Kutch."
+  "why": "Kaul clinched the TATA Open golf tournament by edging out Shubhankar Sharma."
  },
  {
-  "q": "Bangladesh has initiated discussions to procure which advanced multirole fighter aircraft from China?",
+  "q": "Which market regulator recently scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors?",
   "options": [
-   "J-20 Mighty Dragon",
-   "JF-17 Thunder",
-   "J-10CE",
-   "Su-35 Flanker"
-  ],
-  "answer": 2,
-  "why": "Bangladesh initiated discussions to purchase advanced J-10CE fighter jets from China."
- },
- {
-  "q": "How many next-generation anti-submarine and multirole war corvettes have been ordered by the Indian Navy?",
-  "options": [
-   "Four",
-   "Six",
-   "Eight",
-   "Ten"
-  ],
-  "answer": 2,
-  "why": "The Indian Navy placed orders for eight new war corvettes to counter air and submarine threats."
- },
- {
-  "q": "Which tech companies received the highest number of H-1B visa approvals for FY 2026 according to a recent report?",
-  "options": [
-   "Microsoft, Apple, and Meta",
-   "Amazon, Google, and Infosys",
-   "IBM, Oracle, and Intel",
-   "Netflix, Tesla, and Adobe"
+   "RBI",
+   "SEBI",
+   "IRDAI",
+   "TRAI"
   ],
   "answer": 1,
-  "why": "Amazon, Google, and Infosys topped the H-1B visa approvals for FY 2026."
+  "why": "SEBI rolled back its disclosure framework to ease investments."
  },
  {
-  "q": "S.C. Chandrahasan, who recently passed away at the age of 84, was the founder of which organization?",
+  "q": "The Indian Navy's First Training Squadron recently arrived in which neighboring country to strengthen maritime cooperation?",
   "options": [
-   "OfERR",
-   "Amnesty International South Asia",
-   "Red Cross Sri Lanka",
-   "Tamil Eelam Liberation Front"
+   "Sri Lanka",
+   "Maldives",
+   "Bangladesh",
+   "Mauritius"
   ],
-  "answer": 0,
-  "why": "S.C. Chandrahasan was a prominent Sri Lankan Tamil activist and the founder of OfERR."
+  "answer": 1,
+  "why": "The Indian Navy squadron visited the Maldives to boost maritime ties."
+ },
+ {
+  "q": "Which country's AI firm named Mistral recently reported a security incident affecting its sandboxes?",
+  "options": [
+   "United States",
+   "France",
+   "Germany",
+   "United Kingdom"
+  ],
+  "answer": 1,
+  "why": "France-based AI firm Mistral faced a security breach in its sandboxes."
+ },
+ {
+  "q": "India completed a T20 international clean sweep series victory in 2026 against which team?",
+  "options": [
+   "Australia",
+   "England",
+   "Sri Lanka",
+   "Bangladesh"
+  ],
+  "answer": 2,
+  "why": "India defeated Sri Lanka in the third T20I to complete a clean sweep."
  }
 ]
