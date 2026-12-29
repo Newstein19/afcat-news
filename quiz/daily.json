@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which golfer won the TATA Open by defeating Shubhankar Sharma by a single shot?",
+  "q": "Who recently clinched the World Rapid Chess Championship title while remaining undefeated?",
   "options": [
-   "Kaul",
-   "Rashid Khan",
-   "Praggnanandhaa",
-   "Erigaisi"
-  ],
-  "answer": 0,
-  "why": "Kaul clinched the TATA Open golf tournament by edging out Shubhankar Sharma."
- },
- {
-  "q": "Which market regulator recently scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors?",
-  "options": [
-   "RBI",
-   "SEBI",
-   "IRDAI",
-   "TRAI"
-  ],
-  "answer": 1,
-  "why": "SEBI rolled back its disclosure framework to ease investments."
- },
- {
-  "q": "The Indian Navy's First Training Squadron recently arrived in which neighboring country to strengthen maritime cooperation?",
-  "options": [
-   "Sri Lanka",
-   "Maldives",
-   "Bangladesh",
-   "Mauritius"
-  ],
-  "answer": 1,
-  "why": "The Indian Navy squadron visited the Maldives to boost maritime ties."
- },
- {
-  "q": "Which country's AI firm named Mistral recently reported a security incident affecting its sandboxes?",
-  "options": [
-   "United States",
-   "France",
-   "Germany",
-   "United Kingdom"
-  ],
-  "answer": 1,
-  "why": "France-based AI firm Mistral faced a security breach in its sandboxes."
- },
- {
-  "q": "India completed a T20 international clean sweep series victory in 2026 against which team?",
-  "options": [
-   "Australia",
-   "England",
-   "Sri Lanka",
-   "Bangladesh"
+   "D. Gukesh",
+   "R. Praggnanandhaa",
+   "V. Pranav",
+   "Arjun Erigaisi"
   ],
   "answer": 2,
-  "why": "India defeated Sri Lanka in the third T20I to complete a clean sweep."
+  "why": "Indian chess prodigy Pranav won the World Rapid Chess Championship title with an undefeated run."
+ },
+ {
+  "q": "India's Ministry of External Affairs recently expressed deep concern and urged restraint following military strikes on which country?",
+  "options": [
+   "Cuba",
+   "Yemen",
+   "Syria",
+   "Venezuela"
+  ],
+  "answer": 0,
+  "why": "India officially called for restraint following US military strikes on Cuba."
+ },
+ {
+  "q": "According to a recent ruling by Lok Sabha Speaker Om Birla, what is mandatory before an MP can make allegations against a Minister in the House?",
+  "options": [
+   "Prior notice",
+   "Permission from the President",
+   "Approval from the Prime Minister",
+   "A unanimous House resolution"
+  ],
+  "answer": 0,
+  "why": "The Lok Sabha Speaker clarified that rules require prior notice before leveling allegations against any Minister."
+ },
+ {
+  "q": "The Union Finance Ministry recently instructed which institutions to step up cyber vigilance and review response mechanisms?",
+  "options": [
+   "Regional Rural Banks",
+   "Public Sector Banks",
+   "Private Insurance Companies",
+   "Non-Banking Financial Companies"
+  ],
+  "answer": 1,
+  "why": "The Finance Ministry ordered Public Sector Banks to improve cyber security vigilance and review crisis plans."
+ },
+ {
+  "q": "Batter David Bedingham, who scored a commanding 182 runs in a recent Test match against England, represents which country?",
+  "options": [
+   "Australia",
+   "New Zealand",
+   "South Africa",
+   "West Indies"
+  ],
+  "answer": 2,
+  "why": "David Bedingham plays international cricket for South Africa."
  }
 ]
