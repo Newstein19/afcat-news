@@ -1,57 +1,57 @@
 [
  {
-  "q": "Who recently clinched the World Rapid Chess Championship title while remaining undefeated?",
+  "q": "The Indian Army and the Indian Air Force recently conducted a joint humanitarian rescue operation in which snowbound region of Jammu and Kashmir?",
   "options": [
-   "D. Gukesh",
-   "R. Praggnanandhaa",
-   "V. Pranav",
-   "Arjun Erigaisi"
+   "Gurez",
+   "Dras",
+   "Tangdhar",
+   "Pahalgam"
+  ],
+  "answer": 0,
+  "why": "The Indian Army and IAF launched joint rescue operations in snowbound Gurez, J&K."
+ },
+ {
+  "q": "S.K. Bansal, who passed away recently, was associated with which sport as an umpire?",
+  "options": [
+   "Hockey",
+   "Football",
+   "Cricket",
+   "Badminton"
   ],
   "answer": 2,
-  "why": "Indian chess prodigy Pranav won the World Rapid Chess Championship title with an undefeated run."
+  "why": "S.K. Bansal was a former Indian Test cricket umpire."
  },
  {
-  "q": "India's Ministry of External Affairs recently expressed deep concern and urged restraint following military strikes on which country?",
+  "q": "Which Kochi-based startup recently delivered a ₹47 crore order of underwater robots to the Indian Navy?",
   "options": [
-   "Cuba",
-   "Yemen",
-   "Syria",
-   "Venezuela"
-  ],
-  "answer": 0,
-  "why": "India officially called for restraint following US military strikes on Cuba."
- },
- {
-  "q": "According to a recent ruling by Lok Sabha Speaker Om Birla, what is mandatory before an MP can make allegations against a Minister in the House?",
-  "options": [
-   "Prior notice",
-   "Permission from the President",
-   "Approval from the Prime Minister",
-   "A unanimous House resolution"
-  ],
-  "answer": 0,
-  "why": "The Lok Sabha Speaker clarified that rules require prior notice before leveling allegations against any Minister."
- },
- {
-  "q": "The Union Finance Ministry recently instructed which institutions to step up cyber vigilance and review response mechanisms?",
-  "options": [
-   "Regional Rural Banks",
-   "Public Sector Banks",
-   "Private Insurance Companies",
-   "Non-Banking Financial Companies"
+   "IdeaForge",
+   "EyeROV",
+   "Sagar Defence",
+   "Tonbo Imaging"
   ],
   "answer": 1,
-  "why": "The Finance Ministry ordered Public Sector Banks to improve cyber security vigilance and review crisis plans."
+  "why": "Kochi-based tech startup EyeROV delivered a ₹47 crore order to the Indian Navy."
  },
  {
-  "q": "Batter David Bedingham, who scored a commanding 182 runs in a recent Test match against England, represents which country?",
+  "q": "According to a recent report by the Reserve Bank of India (RBI), what was the total value of payment frauds in 2026?",
   "options": [
-   "Australia",
-   "New Zealand",
-   "South Africa",
-   "West Indies"
+   "₹2,150 crore",
+   "₹3,800 crore",
+   "₹5,022 crore",
+   "₹6,400 crore"
   ],
   "answer": 2,
-  "why": "David Bedingham plays international cricket for South Africa."
+  "why": "RBI reported payment frauds jumped nearly 30% to ₹5,022 crore in 2026."
+ },
+ {
+  "q": "According to a CREA report, on how many days did Delhi's air quality meet WHO standards in 2026?",
+  "options": [
+   "3 days",
+   "12 days",
+   "25 days",
+   "40 days"
+  ],
+  "answer": 0,
+  "why": "CREA report revealed Delhi met WHO air quality standards on only 3 days in 2026."
  }
 ]
