@@ -1,57 +1,57 @@
 [
  {
-  "q": "The Indian Army and the Indian Air Force recently conducted a joint humanitarian rescue operation in which snowbound region of Jammu and Kashmir?",
+  "q": "Which state in India recorded the highest number of tiger deaths in 2026?",
   "options": [
-   "Gurez",
-   "Dras",
-   "Tangdhar",
-   "Pahalgam"
-  ],
-  "answer": 0,
-  "why": "The Indian Army and IAF launched joint rescue operations in snowbound Gurez, J&K."
- },
- {
-  "q": "S.K. Bansal, who passed away recently, was associated with which sport as an umpire?",
-  "options": [
-   "Hockey",
-   "Football",
-   "Cricket",
-   "Badminton"
-  ],
-  "answer": 2,
-  "why": "S.K. Bansal was a former Indian Test cricket umpire."
- },
- {
-  "q": "Which Kochi-based startup recently delivered a ₹47 crore order of underwater robots to the Indian Navy?",
-  "options": [
-   "IdeaForge",
-   "EyeROV",
-   "Sagar Defence",
-   "Tonbo Imaging"
+   "Maharashtra",
+   "Madhya Pradesh",
+   "Tamil Nadu",
+   "Karnataka"
   ],
   "answer": 1,
-  "why": "Kochi-based tech startup EyeROV delivered a ₹47 crore order to the Indian Navy."
+  "why": "Madhya Pradesh recorded the highest number of tiger deaths in 2026 with 65 casualties."
  },
  {
-  "q": "According to a recent report by the Reserve Bank of India (RBI), what was the total value of payment frauds in 2026?",
+  "q": "The Indian Army conducted intensive avalanche rescue operations at which location near Dras, Ladakh?",
   "options": [
-   "₹2,150 crore",
-   "₹3,800 crore",
-   "₹5,022 crore",
-   "₹6,400 crore"
+   "Kargil",
+   "Siachen",
+   "Minamarg",
+   "Leh"
   ],
   "answer": 2,
-  "why": "RBI reported payment frauds jumped nearly 30% to ₹5,022 crore in 2026."
+  "why": "The Indian Army carried out rescue operations in the avalanche-hit Minamarg area near Dras."
  },
  {
-  "q": "According to a CREA report, on how many days did Delhi's air quality meet WHO standards in 2026?",
+  "q": "According to a report by the RBI, by what percentage did payment frauds in India increase in 2026?",
   "options": [
-   "3 days",
-   "12 days",
-   "25 days",
-   "40 days"
+   "Nearly 10%",
+   "Nearly 20%",
+   "Nearly 30%",
+   "Nearly 50%"
   ],
-  "answer": 0,
-  "why": "CREA report revealed Delhi met WHO air quality standards on only 3 days in 2026."
+  "answer": 2,
+  "why": "An RBI report indicated that payment frauds in India jumped by approximately 30% in 2026."
+ },
+ {
+  "q": "Who concluded his 10-year tenure as the United Nations Secretary-General recently?",
+  "options": [
+   "Ban Ki-moon",
+   "Kofi Annan",
+   "António Guterres",
+   "Javier Pérez de Cuéllar"
+  ],
+  "answer": 2,
+  "why": "António Guterres finished his decade-long term as the head of the United Nations."
+ },
+ {
+  "q": "Which New Zealand cricketer was recently knighted for his services to the sport?",
+  "options": [
+   "Ross Taylor",
+   "Brendon McCullum",
+   "Kane Williamson",
+   "Daniel Vettori"
+  ],
+  "answer": 2,
+  "why": "Kane Williamson, the New Zealand cricket great, received a knighthood for his contributions to cricket."
  }
 ]
