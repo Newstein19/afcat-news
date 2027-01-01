@@ -1,57 +1,57 @@
 [
  {
-  "q": "Which state in India recorded the highest number of tiger deaths in 2026?",
+  "q": "What is the total value of the Indian Army's modernization pipeline as they enter 2027?",
   "options": [
-   "Maharashtra",
-   "Madhya Pradesh",
-   "Tamil Nadu",
-   "Karnataka"
+   "Rs 5 lakh crore",
+   "Rs 7.5 lakh crore",
+   "Nearly Rs 10 lakh crore",
+   "Rs 15 lakh crore"
+  ],
+  "answer": 2,
+  "why": "The Indian Army started 2027 with a modernization pipeline valued at nearly Rs 10 lakh crore."
+ },
+ {
+  "q": "Which two sports federations were recently suspended by the Indian Sports Ministry due to governance failures?",
+  "options": [
+   "Cricket and Hockey",
+   "Boxing and Golf",
+   "Football and Badminton",
+   "Wrestling and Athletics"
   ],
   "answer": 1,
-  "why": "Madhya Pradesh recorded the highest number of tiger deaths in 2026 with 65 casualties."
+  "why": "The Sports Ministry suspended the Boxing Federation of India and the Indian Golf Union."
  },
  {
-  "q": "The Indian Army conducted intensive avalanche rescue operations at which location near Dras, Ladakh?",
+  "q": "What specific action did the Indian Army take in response to the avalanche incident in Gurez?",
   "options": [
-   "Kargil",
-   "Siachen",
-   "Minamarg",
-   "Leh"
+   "Declared a state of emergency",
+   "Conducted air strikes",
+   "Mobilized specialized rescue and medical teams",
+   "Closed the border to civilians"
   ],
   "answer": 2,
-  "why": "The Indian Army carried out rescue operations in the avalanche-hit Minamarg area near Dras."
+  "why": "Eight Indian Army rescue teams were dispatched to provide assistance in the avalanche-hit Gurez village."
  },
  {
-  "q": "According to a report by the RBI, by what percentage did payment frauds in India increase in 2026?",
+  "q": "What is the penalty amount for City Gas Distribution (CGD) entities for each missing piped gas connection target?",
   "options": [
-   "Nearly 10%",
-   "Nearly 20%",
-   "Nearly 30%",
-   "Nearly 50%"
+   "Rs 250",
+   "Rs 500",
+   "Rs 750",
+   "Rs 1000"
   ],
   "answer": 2,
-  "why": "An RBI report indicated that payment frauds in India jumped by approximately 30% in 2026."
+  "why": "CGD entities face a penalty of Rs 750 for every domestic piped gas connection that falls short of their target."
  },
  {
-  "q": "Who concluded his 10-year tenure as the United Nations Secretary-General recently?",
+  "q": "Which two new plant species were recently identified by botanists in India?",
   "options": [
-   "Ban Ki-moon",
-   "Kofi Annan",
-   "António Guterres",
-   "Javier Pérez de Cuéllar"
+   "Cyananthus hookeri and Sonerila roxburghii",
+   "Rosa indica and Solanum tuberosum",
+   "Lotus flora and Ficus indica",
+   "Mangifera indica and Azadirachta indica"
   ],
-  "answer": 2,
-  "why": "António Guterres finished his decade-long term as the head of the United Nations."
- },
- {
-  "q": "Which New Zealand cricketer was recently knighted for his services to the sport?",
-  "options": [
-   "Ross Taylor",
-   "Brendon McCullum",
-   "Kane Williamson",
-   "Daniel Vettori"
-  ],
-  "answer": 2,
-  "why": "Kane Williamson, the New Zealand cricket great, received a knighthood for his contributions to cricket."
+  "answer": 0,
+  "why": "Botanists have officially identified Cyananthus hookeri and Sonerila roxburghii as new plant species."
  }
 ]
