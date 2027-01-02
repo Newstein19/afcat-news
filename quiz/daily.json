@@ -1,57 +1,57 @@
 [
  {
-  "q": "What is the total value of the Indian Army's modernization pipeline as they enter 2027?",
+  "q": "The Indian Air Force recently carried out a massive evacuation of over 1,100 people after severe avalanches struck which valley in Jammu and Kashmir?",
   "options": [
-   "Rs 5 lakh crore",
-   "Rs 7.5 lakh crore",
-   "Nearly Rs 10 lakh crore",
-   "Rs 15 lakh crore"
-  ],
-  "answer": 2,
-  "why": "The Indian Army started 2027 with a modernization pipeline valued at nearly Rs 10 lakh crore."
- },
- {
-  "q": "Which two sports federations were recently suspended by the Indian Sports Ministry due to governance failures?",
-  "options": [
-   "Cricket and Hockey",
-   "Boxing and Golf",
-   "Football and Badminton",
-   "Wrestling and Athletics"
+   "Nubra Valley",
+   "Gurez Valley",
+   "Spiti Valley",
+   "Aru Valley"
   ],
   "answer": 1,
-  "why": "The Sports Ministry suspended the Boxing Federation of India and the Indian Golf Union."
+  "why": "The IAF safely evacuated 1,160 civilians from the avalanche-hit Gurez Valley."
  },
  {
-  "q": "What specific action did the Indian Army take in response to the avalanche incident in Gurez?",
+  "q": "India's indigenous defence system 'Pinaka', which recently validated its maximum operational strike range, is a:",
   "options": [
-   "Declared a state of emergency",
-   "Conducted air strikes",
-   "Mobilized specialized rescue and medical teams",
-   "Closed the border to civilians"
+   "Surface-to-air missile",
+   "Multi-barrel rocket launcher system",
+   "Anti-submarine torpedo",
+   "Unmanned combat aerial vehicle"
+  ],
+  "answer": 1,
+  "why": "Pinaka is an indigenous multi-barrel rocket launcher system developed for the armed forces."
+ },
+ {
+  "q": "Citizens of which country formed the largest group of foreign arrivals as Nepal recorded its highest-ever tourist numbers?",
+  "options": [
+   "China",
+   "United States",
+   "India",
+   "United Kingdom"
   ],
   "answer": 2,
-  "why": "Eight Indian Army rescue teams were dispatched to provide assistance in the avalanche-hit Gurez village."
+  "why": "Indian visitors topped the list of foreign tourist arrivals in Nepal."
  },
  {
-  "q": "What is the penalty amount for City Gas Distribution (CGD) entities for each missing piped gas connection target?",
+  "q": "In the aviation sector, what does the abbreviation 'ATF' stand for?",
   "options": [
-   "Rs 250",
-   "Rs 500",
-   "Rs 750",
-   "Rs 1000"
-  ],
-  "answer": 2,
-  "why": "CGD entities face a penalty of Rs 750 for every domestic piped gas connection that falls short of their target."
- },
- {
-  "q": "Which two new plant species were recently identified by botanists in India?",
-  "options": [
-   "Cyananthus hookeri and Sonerila roxburghii",
-   "Rosa indica and Solanum tuberosum",
-   "Lotus flora and Ficus indica",
-   "Mangifera indica and Azadirachta indica"
+   "Aviation Turbine Fuel",
+   "Advanced Transport Fuel",
+   "Automotive Turbo Fuel",
+   "Aero Transmission Fluid"
   ],
   "answer": 0,
-  "why": "Botanists have officially identified Cyananthus hookeri and Sonerila roxburghii as new plant species."
+  "why": "ATF stands for Aviation Turbine Fuel, the specialized fuel used to power aircraft."
+ },
+ {
+  "q": "According to official data, India's foreign exchange reserves recently crossed which milestone mark to touch $702.43 billion?",
+  "options": [
+   "$650 billion",
+   "$700 billion",
+   "$750 billion",
+   "$800 billion"
+  ],
+  "answer": 1,
+  "why": "A jump of $1.56 billion pushed India's forex reserves past the $700 billion mark."
  }
 ]
